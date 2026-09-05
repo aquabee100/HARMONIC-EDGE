@@ -1,0 +1,141 @@
+{
+  "stage": "R4-A2 operational workflow semantics",
+  "algorithm_changed": false,
+  "experiments_rerun": false,
+  "semantic_contract": {
+    "general_target": "c = B2.T y for an independently registered operational edge template y",
+    "registered_canonical_template": "y = B2 q; c = B2.T B2 q",
+    "q_meaning": "signed protocol-level control/acknowledgement transaction volume per face",
+    "constraint_meaning": "preserve the oriented face-integral signature of the registered closed transaction",
+    "not_claimed": [
+      "packet ordering",
+      "per-edge minimum traffic",
+      "physical reconstruction of the SWaT communication network"
+    ]
+  },
+  "worked_example": {
+    "node_roles": {
+      "0": "FIT401 sensor gateway",
+      "1": "edge controller / offload server",
+      "2": "UV401 actuator gateway",
+      "3": "PLC acknowledgement gateway",
+      "4": "generic IP transit router",
+      "5": "authenticated control gateway",
+      "6": "P5 coordination controller",
+      "7": "MV501 actuator gateway"
+    },
+    "B1B2_inf_norm": 0.0,
+    "face_gram": [
+      [
+        5.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        4.0
+      ]
+    ],
+    "activation_q": [
+      0.15,
+      0.0
+    ],
+    "target_c": [
+      0.75,
+      -0.15
+    ],
+    "graph_face_signature": [
+      0.0,
+      0.0
+    ],
+    "graph_balance_residual": 0.0,
+    "graph_signature_residual": 0.7648529270389177,
+    "canonical_balance_residual": 1.1102230246251565e-16,
+    "canonical_signature_residual": 0.0,
+    "minimum_norm_balance_residual": 4.6623377723321824e-15,
+    "minimum_norm_signature_residual": 3.608224830031759e-16,
+    "target_representability_residual": 1.3877787807814457e-16,
+    "rank_B2T": 2,
+    "rank_B2TB2": 2,
+    "orientation_edge_template_error": 0.0,
+    "orientation_target_covariance_error": 0.0
+  },
+  "swat_adapter_audit": {
+    "trace_role": "real chronological workflow activity and process context",
+    "network_role": "modeled edge topology, transaction faces, capacities and servers",
+    "attack_labels_used_for_task_generation": false,
+    "scales": {
+      "N30": {
+        "n_modeled_faces": 15,
+        "n_emitted_tasks": 127,
+        "logical_workflows_represented": 20,
+        "all_20_logical_workflows_represented": true,
+        "deterministic_replay": true,
+        "max_old_new_target_error": 0.0,
+        "max_template_signature_error": 0.0,
+        "max_target_representability_error": 5.919462171004304e-15,
+        "max_source_sink_balance_sum": 0.0,
+        "face_counts": {
+          "0": 8,
+          "1": 4,
+          "2": 17,
+          "3": 21,
+          "4": 7,
+          "5": 1,
+          "6": 1,
+          "7": 3,
+          "8": 10,
+          "9": 5,
+          "10": 18,
+          "11": 2,
+          "12": 13,
+          "13": 16,
+          "14": 1
+        }
+      },
+      "N60": {
+        "n_modeled_faces": 37,
+        "n_emitted_tasks": 127,
+        "logical_workflows_represented": 20,
+        "all_20_logical_workflows_represented": true,
+        "deterministic_replay": true,
+        "max_old_new_target_error": 0.0,
+        "max_template_signature_error": 0.0,
+        "max_target_representability_error": 2.6825794204732144e-15,
+        "max_source_sink_balance_sum": 0.0,
+        "face_counts": {
+          "0": 6,
+          "1": 1,
+          "2": 7,
+          "3": 15,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 3,
+          "8": 10,
+          "9": 5,
+          "10": 18,
+          "11": 2,
+          "12": 13,
+          "13": 16,
+          "14": 1,
+          "15": 2,
+          "16": 3,
+          "17": 10,
+          "18": 6,
+          "19": 6
+        }
+      }
+    }
+  },
+  "gates": {
+    "chain_complex": true,
+    "graph_flow_preserves_source_sink": true,
+    "graph_flow_violates_workflow_signature": true,
+    "canonical_template_is_jointly_feasible": true,
+    "minimum_norm_particular_is_jointly_feasible": true,
+    "target_space_identity_supported": true,
+    "orientation_covariance": true,
+    "swat_adapter_target_contract": true
+  },
+  "all_gates_pass": true
+}

@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "case_id": "nominal_seed904__tors_li2025",
+  "scenario_id": "nominal_seed904",
+  "regime": "nominal",
+  "seed": 904,
+  "method": "tors_li2025",
+  "method_label": "TORS",
+  "coordinate_passes": 0,
+  "decision_time_model_s": 0.28649531231786546,
+  "decision_time_s": 0.005355525005143136,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    3,
+    12,
+    7
+  ],
+  "beta_1": 3,
+  "model_objective": 17.068320899328846,
+  "model_realised_objective": 17.068320899328846,
+  "capacity_violation": 0.0,
+  "equality_violation": 3.0976080410425797e-15,
+  "max_workflow_violation": 3.0976080410425797e-15,
+  "registered_feasible": true,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Predeclared Phase-2 comparison. Placement is selected by the frozen method adaptation; the selected placement is then routed through the common registered node-face harmonic response before ns-3 packet-service replay."
+}

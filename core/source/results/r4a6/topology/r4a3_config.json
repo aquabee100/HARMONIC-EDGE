@@ -1,0 +1,79 @@
+{
+  "rows": 360,
+  "decision_rows": 6480,
+  "jobs": 360,
+  "elapsed_s": 11.549729065000065,
+  "config": {
+    "scale": "N30",
+    "seeds": [
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529
+    ],
+    "methods": [
+      "particular",
+      "harmonic"
+    ],
+    "conditions": [
+      "beta0",
+      "registered_beta5",
+      "beta10",
+      "beta15",
+      "label_permuted_beta5",
+      "rotated_beta5"
+    ],
+    "label_derangement": {
+      "0": 3,
+      "1": 2,
+      "2": 1,
+      "3": 0
+    },
+    "search_tol": 0.001,
+    "final_tol": 2e-05,
+    "residual_tol": 2e-06,
+    "engine": {
+      "batch_size": 3,
+      "routing_window": 1.5,
+      "candidate_pool": 3,
+      "max_coordinate_passes": 1,
+      "deadline_penalty": 8.0,
+      "weight_network": 0.25,
+      "weight_energy": 0.02,
+      "backlog_cost": 1.0,
+      "congestion_weight": 1.0,
+      "control_fraction": 0.15
+    },
+    "timeline_mode": "execution_only",
+    "particular_screened_placement": true,
+    "preregistration_sha256": "8642e05fdd2e189d4312697e8110fdf33a33bb3b026519466fd6328e5a48a98c"
+  },
+  "config_hash": "59d81dfc46b75efa",
+  "release_hash": "adeb6a1f91bb9a3c"
+}

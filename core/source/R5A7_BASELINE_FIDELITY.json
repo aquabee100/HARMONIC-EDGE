@@ -1,0 +1,15 @@
+{
+  "scope": "common workflow-signature-feasible whole-task adaptation",
+  "routing": "identical harmonic response with conservation, registered face signature, and shared non-cancelling capacity",
+  "methods": {
+    "comg_chen2016": {"retained": "congestion-game server best response", "coordinate_passes": 0},
+    "data_msga_sahni2019": {"retained": "data-aware schedule plus greedy adjustment", "coordinate_passes": 2},
+    "mdag_sahni2021": {"retained": "upward-rank/earliest-finish placement", "coordinate_passes": 0},
+    "mhmt_pco_sahni2021": {"retained": "marginal communication-compute whole-task endpoint plus adjustment", "coordinate_passes": 2},
+    "auction_dto_liu2023": {"retained": "urgency-ordered capacity-scarcity bidding", "coordinate_passes": 0},
+    "tors_li2025": {"retained": "observable path/server self-decision", "coordinate_passes": 0},
+    "cec_zhang2022": {"retained": "delay-aware endpoint selection", "coordinate_passes": 0},
+    "spbp_zhao2025": {"retained": "queue/rate-biased endpoint selection", "coordinate_passes": 0}
+  },
+  "restriction": "No row is claimed to be a bit-for-bit reproduction of the original wireless, DAG, auction, partial-offloading, or distributed protocol."
+}

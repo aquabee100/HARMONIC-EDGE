@@ -1,0 +1,17 @@
+{
+  "dataset": "battledim",
+  "n_windows": 250,
+  "strata": {
+    "low_leak_pressure": 125,
+    "high_leak_pressure": 125
+  },
+  "activity_range": [
+    0.0,
+    1.0
+  ],
+  "stress_range": [
+    0.0,
+    1.0
+  ],
+  "stratum_rule": "median split on leakage/pressure-derived stress; labels not used by optimizer"
+}

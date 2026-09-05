@@ -1,0 +1,133 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.12.13-x86_64-with-glibc2.41",
+  "processor": "",
+  "cpu_count": 5,
+  "numpy": "2.3.5",
+  "timestamp_utc": "2026-07-26T02:29:23Z",
+  "scaling_specs": [
+    {
+      "name": "G30",
+      "rows": 5,
+      "cols": 6,
+      "beta_1": 5,
+      "K": 3,
+      "seeds": [
+        600,
+        601,
+        602
+      ],
+      "full_reference": true
+    },
+    {
+      "name": "G60",
+      "rows": 6,
+      "cols": 10,
+      "beta_1": 8,
+      "K": 3,
+      "seeds": [
+        600,
+        601,
+        602
+      ],
+      "full_reference": true
+    },
+    {
+      "name": "G100",
+      "rows": 10,
+      "cols": 10,
+      "beta_1": 8,
+      "K": 3,
+      "seeds": [
+        600,
+        601
+      ],
+      "full_reference": true
+    },
+    {
+      "name": "G144",
+      "rows": 12,
+      "cols": 12,
+      "beta_1": 10,
+      "K": 2,
+      "seeds": [
+        600,
+        601
+      ],
+      "full_reference": true
+    },
+    {
+      "name": "G60_K2",
+      "rows": 6,
+      "cols": 10,
+      "beta_1": 8,
+      "K": 2,
+      "seeds": [
+        605
+      ],
+      "full_reference": true
+    },
+    {
+      "name": "G60_K4",
+      "rows": 6,
+      "cols": 10,
+      "beta_1": 8,
+      "K": 4,
+      "seeds": [
+        605
+      ],
+      "full_reference": true
+    },
+    {
+      "name": "G60_K6",
+      "rows": 6,
+      "cols": 10,
+      "beta_1": 8,
+      "K": 6,
+      "seeds": [
+        605
+      ],
+      "full_reference": false
+    },
+    {
+      "name": "G225",
+      "rows": 15,
+      "cols": 15,
+      "beta_1": 12,
+      "K": 4,
+      "seeds": [
+        600,
+        601,
+        602
+      ],
+      "full_reference": false
+    }
+  ],
+  "dynamic_registry": {
+    "N30": [
+      620,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      627
+    ],
+    "N60": [
+      620,
+      621,
+      622,
+      623,
+      624
+    ]
+  },
+  "dynamic_methods": [
+    "particular",
+    "harmonic_coop",
+    "cec_graph_relaxation",
+    "cec_workflow_nullspace",
+    "cec_workflow_repair"
+  ],
+  "memory_note": "Peak RSS delta is sampled process RSS and is environment-dependent; it is not a solver-internal allocation certificate."
+}

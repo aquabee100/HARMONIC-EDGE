@@ -1,0 +1,379 @@
+{
+  "mapping_version": "stage5d-swat-v1",
+  "algorithm_changed": false,
+  "workflow_count": 20,
+  "normalization": {
+    "method": "per-tag all-trace positive q95, clipped to [0,1]",
+    "uses_attack_labels": false,
+    "workflow_score": "max(mean(normalized_sensor_activity), max(normalized_actuator_activity))"
+  },
+  "priority_counts_expected": {
+    "SAFETY": 3,
+    "CRITICAL": 8,
+    "HIGH": 8,
+    "LOW": 1
+  },
+  "workflows": [
+    {
+      "workflow_id": "p1_level",
+      "kind": "intra",
+      "stages": [
+        "P1"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "LIT101"
+      ],
+      "actuators": [
+        "MV101",
+        "P101"
+      ],
+      "basis": "Raw-water tank level coordinated with inlet valve and primary transfer pump."
+    },
+    {
+      "workflow_id": "p1_flow",
+      "kind": "intra",
+      "stages": [
+        "P1"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "FIT101"
+      ],
+      "actuators": [
+        "P101",
+        "P102"
+      ],
+      "basis": "Raw-water flow coordinated with transfer pumps."
+    },
+    {
+      "workflow_id": "p1_backup",
+      "kind": "intra",
+      "stages": [
+        "P1"
+      ],
+      "priority": "LOW",
+      "deadline_ms": 100,
+      "sensors": [
+        "LIT101"
+      ],
+      "actuators": [
+        "P102"
+      ],
+      "basis": "Backup transfer-pump synchronization."
+    },
+    {
+      "workflow_id": "p2_dosing",
+      "kind": "intra",
+      "stages": [
+        "P2"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "AIT201",
+        "AIT202",
+        "AIT203"
+      ],
+      "actuators": [
+        "P201",
+        "P203",
+        "P205"
+      ],
+      "basis": "Conductivity, pH, and ORP analyzers coordinated with representative dosing pumps."
+    },
+    {
+      "workflow_id": "p2_feed",
+      "kind": "intra",
+      "stages": [
+        "P2"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "FIT201"
+      ],
+      "actuators": [
+        "MV201"
+      ],
+      "basis": "UF-feed flow coordinated with the P2 outlet valve."
+    },
+    {
+      "workflow_id": "p3_uf_level",
+      "kind": "intra",
+      "stages": [
+        "P3"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "LIT301"
+      ],
+      "actuators": [
+        "P301",
+        "P302"
+      ],
+      "basis": "UF feed-water tank level coordinated with UF feed pumps."
+    },
+    {
+      "workflow_id": "p3_uf_flow",
+      "kind": "intra",
+      "stages": [
+        "P3"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "FIT301"
+      ],
+      "actuators": [
+        "P301",
+        "P302"
+      ],
+      "basis": "UF feed flow coordinated with UF feed pumps."
+    },
+    {
+      "workflow_id": "p3_pressure",
+      "kind": "intra",
+      "stages": [
+        "P3"
+      ],
+      "priority": "SAFETY",
+      "deadline_ms": 5,
+      "sensors": [
+        "DPIT301"
+      ],
+      "actuators": [
+        "P301",
+        "P302"
+      ],
+      "basis": "Differential-pressure interlock coordinated with UF feed pumps."
+    },
+    {
+      "workflow_id": "p3_backwash",
+      "kind": "intra",
+      "stages": [
+        "P3"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "DPIT301",
+        "FIT301"
+      ],
+      "actuators": [
+        "MV301",
+        "MV302",
+        "MV303",
+        "MV304"
+      ],
+      "basis": "UF pressure/flow coordinated with the four backwash valves."
+    },
+    {
+      "workflow_id": "p4_dechlor",
+      "kind": "intra",
+      "stages": [
+        "P4"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "AIT402"
+      ],
+      "actuators": [
+        "P403",
+        "P404"
+      ],
+      "basis": "ORP analyzer coordinated with sodium-bisulfite dosing pumps."
+    },
+    {
+      "workflow_id": "p4_uv",
+      "kind": "intra",
+      "stages": [
+        "P4"
+      ],
+      "priority": "SAFETY",
+      "deadline_ms": 5,
+      "sensors": [
+        "FIT401"
+      ],
+      "actuators": [
+        "UV401"
+      ],
+      "basis": "RO-feed flow coordinated with UV dechlorination; this relation is explicitly exposed by the documented FIT401 attack intent."
+    },
+    {
+      "workflow_id": "p5_ro_feed",
+      "kind": "intra",
+      "stages": [
+        "P5"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "AIT503"
+      ],
+      "actuators": [
+        "MV501"
+      ],
+      "basis": "RO-feed conductivity coordinated with the RO feed valve."
+    },
+    {
+      "workflow_id": "p5_ro_press",
+      "kind": "intra",
+      "stages": [
+        "P5"
+      ],
+      "priority": "SAFETY",
+      "deadline_ms": 5,
+      "sensors": [
+        "PIT501",
+        "PIT503"
+      ],
+      "actuators": [
+        "P501",
+        "P502"
+      ],
+      "basis": "RO high-pressure and concentrate pressure coordinated with high-pressure pumps."
+    },
+    {
+      "workflow_id": "p5_ro_flow",
+      "kind": "intra",
+      "stages": [
+        "P5"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "FIT501",
+        "FIT502",
+        "FIT503",
+        "FIT504"
+      ],
+      "actuators": [
+        "MV502",
+        "MV503",
+        "MV504"
+      ],
+      "basis": "RO feed, permeate, concentrate, and recirculation flow coordinated with RO valves."
+    },
+    {
+      "workflow_id": "p6_permeate",
+      "kind": "intra",
+      "stages": [
+        "P6"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "FIT601"
+      ],
+      "actuators": [
+        "P601"
+      ],
+      "basis": "RO permeate/UF-backwash flow coordinated with the permeate transfer pump."
+    },
+    {
+      "workflow_id": "p6_backwash",
+      "kind": "intra",
+      "stages": [
+        "P6"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "FIT601"
+      ],
+      "actuators": [
+        "P602",
+        "P603"
+      ],
+      "basis": "UF-backwash flow coordinated with the backwash and CIP pumps."
+    },
+    {
+      "workflow_id": "x_p1p3",
+      "kind": "cross",
+      "stages": [
+        "P1",
+        "P3"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "FIT101",
+        "LIT101",
+        "FIT301",
+        "LIT301"
+      ],
+      "actuators": [
+        "MV201",
+        "P301"
+      ],
+      "basis": "Raw-intake to UF-feed coordination along the documented material-flow path."
+    },
+    {
+      "workflow_id": "x_p3p4",
+      "kind": "cross",
+      "stages": [
+        "P3",
+        "P4"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "FIT301",
+        "DPIT301",
+        "FIT401",
+        "LIT401"
+      ],
+      "actuators": [
+        "P401",
+        "UV401"
+      ],
+      "basis": "UF-output/backpressure to dechlorination-feed coordination."
+    },
+    {
+      "workflow_id": "x_p4p5",
+      "kind": "cross",
+      "stages": [
+        "P4",
+        "P5"
+      ],
+      "priority": "CRITICAL",
+      "deadline_ms": 10,
+      "sensors": [
+        "FIT401",
+        "AIT402",
+        "PIT501",
+        "FIT501"
+      ],
+      "actuators": [
+        "P501",
+        "MV501"
+      ],
+      "basis": "Dechlorination-feed to RO-feed coordination."
+    },
+    {
+      "workflow_id": "x_p5p6",
+      "kind": "cross",
+      "stages": [
+        "P5",
+        "P6"
+      ],
+      "priority": "HIGH",
+      "deadline_ms": 33,
+      "sensors": [
+        "FIT503",
+        "FIT504",
+        "PIT502",
+        "FIT601"
+      ],
+      "actuators": [
+        "P601"
+      ],
+      "basis": "RO recovery/permeate to transfer/backwash coordination."
+    }
+  ]
+}

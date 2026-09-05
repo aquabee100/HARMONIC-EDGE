@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "case_id": "nominal_seed908__maxmin_braun2001",
+  "scenario_id": "nominal_seed908",
+  "regime": "nominal",
+  "seed": 908,
+  "method": "maxmin_braun2001",
+  "method_label": "Max-Min",
+  "coordinate_passes": 0,
+  "decision_time_model_s": 0.2594033803091907,
+  "decision_time_s": 0.005720549001125619,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    12,
+    0,
+    8
+  ],
+  "beta_1": 3,
+  "model_objective": 20.171695534239042,
+  "model_realised_objective": 20.171695534239042,
+  "capacity_violation": 0.0,
+  "equality_violation": 3.156945086030967e-15,
+  "max_workflow_violation": 3.156945086030967e-15,
+  "registered_feasible": true,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Predeclared Phase-2 comparison. Placement is selected by the frozen method adaptation; the selected placement is then routed through the common registered node-face harmonic response before ns-3 packet-service replay."
+}

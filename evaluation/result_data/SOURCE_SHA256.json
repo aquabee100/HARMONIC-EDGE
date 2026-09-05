@@ -1,0 +1,18 @@
+{
+  "certified_budget_sources": {
+    "anytime_100ms_paired_statistics.csv": "34e1dbfc0084bb9abbcd689a00e427da5b1a11653894c61dd3bc262c966fda71",
+    "anytime_100ms_vs_registered_baselines.csv": "96221635d6b43cfa541182a299ef28dd5af61d0562129cc994179731788c672e",
+    "anytime_certification_audit.csv": "b0f0017a54296f6e5fb982622750b1ffb256d2cc691142629f291552226903bb"
+  },
+  "fit_sources": {
+    "BLOCK1_RELIABILITY_SUMMARY.txt": "e6c86c80af75c27a06821f451f4e9c40c2bc3522c344feac42c5997ba38e4056",
+    "BLOCK2_RELIABILITY_SUMMARY.txt": "a54a0f3e56860d136c3184694b1dba85d811177e3004fa4da7c4a477346d749e",
+    "BLOCK3_REPLACEMENT1_EXECUTION2_ANALYSIS_SUMMARY.txt": "643ca2416f56faa92b85ed7a010f35e9fe6d477d8cf4d68ef0a7e779d37db225",
+    "REPEATED_WIRELESS_RELIABILITY_3BLOCK_CONSOLIDATED_SUMMARY.txt": "e22e7290177ef846e2cbf04096aaaf708d2e2eecd93aa9299b609c9844de5187"
+  },
+  "registered_baselines": {
+    "harmonic_vs_registered_baselines.csv": "bbbf6d4cd2d72e9f2c39ef5a6d3037d6ea267e0c90bc032e9dc3549982c46a60",
+    "registered_baseline_summary.csv": "2ce8f74d1e43c5d6db352c7cc0c67df5c9fcff5584eecaeba3b8442692157ab2",
+    "registered_paired_statistics.csv": "cb01c042908d12d901cf36a6b75999b32c9b03e7c619bf643f36bb56952ea7d8"
+  }
+}

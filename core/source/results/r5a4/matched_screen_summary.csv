@@ -1,0 +1,4 @@
+regime,n_instances,topology_exact_hit_rate,graph_exact_hit_rate,topology_mean_gap_pct,graph_mean_gap_pct,graph_worst_gap_pct,screen_action_change_rate,max_topology_capacity_violation,max_topology_equality_violation
+nominal,10,1.0,0.6,0.0,1.547372455848237,7.50855289228169,0.4,0.0,5.286581106441188e-15
+tight,10,1.0,0.6,0.0,4.508104112656381,22.10080889300838,0.4,0.0,5.2263737829166095e-15
+very_tight_loaded,10,1.0,0.5,0.0,5.041371611808663,16.15094554974636,0.5,0.0,4.571630624897576e-15

@@ -1,0 +1,2 @@
+scale,seed,batch,exact_objective,online_objective,realised_gap,certified_gap,exact_placement,online_placement,placement_hit,exact_evals,online_evals,certificate_contains
+N60,6000,0,13.526569559890369,13.526569559890369,0.0,0.21836940401548205,34;12;41,34;12;41,1,741,17,1

@@ -1,0 +1,78 @@
+[
+  {
+    "scale": "N30",
+    "n": 30,
+    "part_miss": 0.08518518518518516,
+    "harm_miss": 0.07777777777777775,
+    "miss_effect": -0.007407407407407417,
+    "part_p95": 4.566997429980242,
+    "harm_p95": 4.528776812167189,
+    "p95_effect": -0.008513479963789868,
+    "part_mean": 3.4000342085845414,
+    "harm_mean": 3.3484903115531623,
+    "mean_effect": -0.014807189666781623,
+    "part_network_delay": 1.0276994478298707,
+    "harm_network_delay": 0.974994180405691,
+    "network_delay_effect": -0.0482125157714078,
+    "part_realised_score": 76.98750869661208,
+    "harm_realised_score": 75.01715259473023,
+    "realised_score_effect": -0.024354818969135286,
+    "part_decision_ms": 28.53110740002699,
+    "harm_decision_ms": 42.11365744998956,
+    "decision_ms_effect": 0.4799783170838325,
+    "p95_wtl": [
+      24,
+      0,
+      6
+    ],
+    "score_wtl": [
+      30,
+      0,
+      0
+    ],
+    "gates": {
+      "zero_violations": true,
+      "mean_score_no_worse": true,
+      "p95_not_worse_more_than_0_25pct": true
+    },
+    "passed": true
+  },
+  {
+    "scale": "N60",
+    "n": 30,
+    "part_miss": 0.08703703703703701,
+    "harm_miss": 0.08518518518518516,
+    "miss_effect": -0.00185185185185185,
+    "part_p95": 4.569623015332588,
+    "harm_p95": 4.556062301607296,
+    "p95_effect": -0.002722647211573503,
+    "part_mean": 3.4013871780254648,
+    "harm_mean": 3.3942782340853914,
+    "mean_effect": -0.0015978864089684073,
+    "part_network_delay": 1.0095190035646993,
+    "harm_network_delay": 0.9694331848669042,
+    "network_delay_effect": -0.03601685427232978,
+    "part_realised_score": 79.37870983109288,
+    "harm_realised_score": 78.69369986376356,
+    "realised_score_effect": -0.007430524440874095,
+    "part_decision_ms": 142.94786733892377,
+    "harm_decision_ms": 187.32492227220263,
+    "decision_ms_effect": 0.3153747638886494,
+    "p95_wtl": [
+      14,
+      0,
+      16
+    ],
+    "score_wtl": [
+      22,
+      0,
+      8
+    ],
+    "gates": {
+      "zero_violations": true,
+      "mean_score_no_worse": true,
+      "p95_not_worse_more_than_0_25pct": true
+    },
+    "passed": true
+  }
+]

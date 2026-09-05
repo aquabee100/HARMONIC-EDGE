@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "case_id": "very_tight_loaded_seed908__data_msga_sahni2019",
+  "scenario_id": "very_tight_loaded_seed908",
+  "regime": "very_tight_loaded",
+  "seed": 908,
+  "method": "data_msga_sahni2019",
+  "method_label": "DATA-MSGA",
+  "coordinate_passes": 2,
+  "decision_time_model_s": 0.2594033803091907,
+  "decision_time_s": 0.021704885992221534,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    0,
+    8,
+    3
+  ],
+  "beta_1": 3,
+  "model_objective": 20.404333939696876,
+  "model_realised_objective": 20.404333939696876,
+  "capacity_violation": 0.0,
+  "equality_violation": 4.168880874290618e-15,
+  "max_workflow_violation": 4.168880874290618e-15,
+  "registered_feasible": true,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Predeclared Phase-2 comparison. Placement is selected by the frozen method adaptation; the selected placement is then routed through the common registered node-face harmonic response before ns-3 packet-service replay."
+}

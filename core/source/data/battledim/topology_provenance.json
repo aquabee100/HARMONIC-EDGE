@@ -1,0 +1,17 @@
+{
+  "source": "BattLeDIM L-TOWN.inp",
+  "n_nodes": 785,
+  "n_links": 909,
+  "components": 1,
+  "ordinary_cycle_rank": 125,
+  "sensor_annotated_nodes": 34,
+  "sections": {
+    "JUNCTIONS": 782,
+    "RESERVOIRS": 2,
+    "TANKS": 1,
+    "PIPES": 905,
+    "PUMPS": 1,
+    "VALVES": 3
+  },
+  "claim_boundary": "Hydraulic process topology and SCADA activity provide process-topology context; they are not asserted to be the physical edge-computing communication network."
+}

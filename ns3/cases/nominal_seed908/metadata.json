@@ -1,0 +1,23 @@
+{
+  "case_id": "nominal_seed908",
+  "regime": "nominal",
+  "seed": 908,
+  "decision_time_model_s": 0.2594033803091907,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    0,
+    8,
+    15
+  ],
+  "beta_1": 3,
+  "model_objective": 18.506852530499824,
+  "model_realised_objective": 18.506852530499824,
+  "capacity_violation": 0.0,
+  "equality_violation": 2.0702316715637217e-15,
+  "certified_optimal": true,
+  "certified_relative_gap": 0.0,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Independent ns-3 point-to-point service-edge replay of the selected aggregate physical-edge loads. This phase validates shared packet serialization/queue service, not IP path selection, TSN gating, wireless propagation, loss, retransmission, or protocol semantics."
+}

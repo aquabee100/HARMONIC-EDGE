@@ -1,0 +1,10 @@
+{
+  "tight": {
+    "n": 1,
+    "adaptive_hit_rate": 0.0,
+    "top2_hit_rate": 0.0,
+    "mean_adaptive_size": 2.0,
+    "max_exact_rank": 3,
+    "max_adaptive_gap": 0.006003400581859287
+  }
+}

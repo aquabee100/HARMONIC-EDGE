@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "case_id": "nominal_seed904__mhmt_pco_sahni2021",
+  "scenario_id": "nominal_seed904",
+  "regime": "nominal",
+  "seed": 904,
+  "method": "mhmt_pco_sahni2021",
+  "method_label": "MH-MT-PCO",
+  "coordinate_passes": 2,
+  "decision_time_model_s": 0.28649531231786546,
+  "decision_time_s": 0.018232386006275192,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    12,
+    0,
+    3
+  ],
+  "beta_1": 3,
+  "model_objective": 14.592685578543083,
+  "model_realised_objective": 14.592685578543083,
+  "capacity_violation": 0.0,
+  "equality_violation": 5.705133133423614e-15,
+  "max_workflow_violation": 5.705133133423614e-15,
+  "registered_feasible": true,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Predeclared Phase-2 comparison. Placement is selected by the frozen method adaptation; the selected placement is then routed through the common registered node-face harmonic response before ns-3 packet-service replay."
+}

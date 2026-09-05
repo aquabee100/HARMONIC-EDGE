@@ -1,0 +1,669 @@
+{
+  "coverage": {
+    "rows": 140,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "config_hash": "65dd303fede3bba9",
+    "release_hash": "365f77c1de33b14f"
+  },
+  "fixed_N_vary_beta": {
+    "0": {
+      "deadline_miss_rate": {
+        "harmonic_mean": 0.25,
+        "particular_mean": 0.25,
+        "effect_type": "absolute_difference",
+        "effect": 0.0,
+        "absolute_difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "wilcoxon_p": 1.0,
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      },
+      "p95_latency": {
+        "harmonic_mean": 4.6283401806535505,
+        "particular_mean": 4.6283401806535505,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 0.0,
+        "relative_change_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.0
+        ],
+        "wilcoxon_p": 1.0,
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      },
+      "mean_network_delay": {
+        "harmonic_mean": 1.3822434096326845,
+        "particular_mean": 1.3822434096326845,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 0.0,
+        "relative_change_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.0
+        ],
+        "wilcoxon_p": 1.0,
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      },
+      "total_routing_objective": {
+        "harmonic_mean": 33.49443936696333,
+        "particular_mean": 33.49443936696333,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 0.0,
+        "relative_change_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.0
+        ],
+        "wilcoxon_p": 1.0,
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      },
+      "mean_decision_time_ms": {
+        "harmonic_mean": 6.4382011499977425,
+        "particular_mean": 6.225600099992334,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 0.034652333618295186,
+        "relative_change_pct": 3.465233361829519,
+        "ci95_pct": [
+          2.357398491783208,
+          4.520195930652841
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 0,
+        "ties": 0,
+        "losses": 10
+      }
+    },
+    "5": {
+      "deadline_miss_rate": {
+        "harmonic_mean": 0.22777777777777777,
+        "particular_mean": 0.25,
+        "effect_type": "absolute_difference",
+        "effect": -0.022222222222222227,
+        "absolute_difference_pp": -2.2222222222222228,
+        "ci95_pp": [
+          -5.555555555555558,
+          0.5555555555555566
+        ],
+        "wilcoxon_p": 0.375,
+        "wins": 3,
+        "ties": 6,
+        "losses": 1
+      },
+      "p95_latency": {
+        "harmonic_mean": 4.594983726744462,
+        "particular_mean": 4.628340180653548,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.006658884583796583,
+        "relative_change_pct": -0.6658884583796583,
+        "ci95_pct": [
+          -1.9637074525584564,
+          0.8232238799830227
+        ],
+        "wilcoxon_p": 0.064453125,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "mean_network_delay": {
+        "harmonic_mean": 1.3427620113137593,
+        "particular_mean": 1.3822434096326819,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.028084468895100894,
+        "relative_change_pct": -2.8084468895100896,
+        "ci95_pct": [
+          -4.562891218071263,
+          -1.0956431977907937
+        ],
+        "wilcoxon_p": 0.013671875,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "total_routing_objective": {
+        "harmonic_mean": 32.59118667225213,
+        "particular_mean": 33.49443936696326,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.026193640423457988,
+        "relative_change_pct": -2.619364042345799,
+        "ci95_pct": [
+          -4.56389375794913,
+          -0.6538173520914757
+        ],
+        "wilcoxon_p": 0.01953125,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "mean_decision_time_ms": {
+        "harmonic_mean": 60.73792930000461,
+        "particular_mean": 5.895307399998728,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 9.316086047293073,
+        "relative_change_pct": 931.6086047293073,
+        "ci95_pct": [
+          869.6196950534347,
+          995.6751927916185
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 0,
+        "ties": 0,
+        "losses": 10
+      }
+    },
+    "10": {
+      "deadline_miss_rate": {
+        "harmonic_mean": 0.22222222222222224,
+        "particular_mean": 0.25,
+        "effect_type": "absolute_difference",
+        "effect": -0.02777777777777779,
+        "absolute_difference_pp": -2.777777777777779,
+        "ci95_pp": [
+          -5.01388888888888,
+          -0.5555555555555558
+        ],
+        "wilcoxon_p": 0.125,
+        "wins": 4,
+        "ties": 6,
+        "losses": 0
+      },
+      "p95_latency": {
+        "harmonic_mean": 4.586902597825348,
+        "particular_mean": 4.628340180653549,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.008232937800011348,
+        "relative_change_pct": -0.8232937800011348,
+        "ci95_pct": [
+          -2.461094673020571,
+          1.0544151911715862
+        ],
+        "wilcoxon_p": 0.232421875,
+        "wins": 8,
+        "ties": 0,
+        "losses": 2
+      },
+      "mean_network_delay": {
+        "harmonic_mean": 1.3108113325157356,
+        "particular_mean": 1.3822434096326828,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.05068850072035415,
+        "relative_change_pct": -5.068850072035415,
+        "ci95_pct": [
+          -6.902356804115543,
+          -3.2850710043220466
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 10,
+        "ties": 0,
+        "losses": 0
+      },
+      "total_routing_objective": {
+        "harmonic_mean": 31.79935921691697,
+        "particular_mean": 33.49443936696328,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.04922444940900493,
+        "relative_change_pct": -4.922444940900493,
+        "ci95_pct": [
+          -7.00532498197895,
+          -2.8490759611447873
+        ],
+        "wilcoxon_p": 0.00390625,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "mean_decision_time_ms": {
+        "harmonic_mean": 91.25831304999109,
+        "particular_mean": 4.788020916665421,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 18.08868501038179,
+        "relative_change_pct": 1808.8685010381791,
+        "ci95_pct": [
+          1677.4368895198363,
+          1935.607657986824
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 0,
+        "ties": 0,
+        "losses": 10
+      }
+    },
+    "15": {
+      "deadline_miss_rate": {
+        "harmonic_mean": 0.19999999999999998,
+        "particular_mean": 0.25,
+        "effect_type": "absolute_difference",
+        "effect": -0.050000000000000024,
+        "absolute_difference_pp": -5.000000000000003,
+        "ci95_pp": [
+          -6.666666666666672,
+          -3.333333333333334
+        ],
+        "wilcoxon_p": 0.0078125,
+        "wins": 8,
+        "ties": 2,
+        "losses": 0
+      },
+      "p95_latency": {
+        "harmonic_mean": 4.520357968318256,
+        "particular_mean": 4.6283401806535505,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.02309189392270627,
+        "relative_change_pct": -2.309189392270627,
+        "ci95_pct": [
+          -3.5616055247359264,
+          -0.896834063219115
+        ],
+        "wilcoxon_p": 0.013671875,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "mean_network_delay": {
+        "harmonic_mean": 1.2785429966216069,
+        "particular_mean": 1.3822434096326837,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.07197915237901426,
+        "relative_change_pct": -7.197915237901426,
+        "ci95_pct": [
+          -9.737552561373557,
+          -5.025572736837193
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 10,
+        "ties": 0,
+        "losses": 0
+      },
+      "total_routing_objective": {
+        "harmonic_mean": 30.969678340870463,
+        "particular_mean": 33.494439366963306,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.07264725345404359,
+        "relative_change_pct": -7.264725345404359,
+        "ci95_pct": [
+          -9.983714962533274,
+          -5.0142546758970585
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 10,
+        "ties": 0,
+        "losses": 0
+      },
+      "mean_decision_time_ms": {
+        "harmonic_mean": 136.09482340000153,
+        "particular_mean": 4.691911533344259,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 28.140192278871417,
+        "relative_change_pct": 2814.019227887142,
+        "ci95_pct": [
+          2571.583085079749,
+          3114.9090203302067
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 0,
+        "ties": 0,
+        "losses": 10
+      }
+    }
+  },
+  "fixed_beta_vary_N": {
+    "N30": {
+      "deadline_miss_rate": {
+        "harmonic_mean": 0.22777777777777777,
+        "particular_mean": 0.25,
+        "effect_type": "absolute_difference",
+        "effect": -0.022222222222222227,
+        "absolute_difference_pp": -2.2222222222222228,
+        "ci95_pp": [
+          -5.555555555555558,
+          0.5555555555555566
+        ],
+        "wilcoxon_p": 0.375,
+        "wins": 3,
+        "ties": 6,
+        "losses": 1
+      },
+      "p95_latency": {
+        "harmonic_mean": 4.594983726744462,
+        "particular_mean": 4.628340180653548,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.006658884583796583,
+        "relative_change_pct": -0.6658884583796583,
+        "ci95_pct": [
+          -1.9637074525584564,
+          0.8232238799830227
+        ],
+        "wilcoxon_p": 0.064453125,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "mean_network_delay": {
+        "harmonic_mean": 1.3427620113137593,
+        "particular_mean": 1.3822434096326819,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.028084468895100894,
+        "relative_change_pct": -2.8084468895100896,
+        "ci95_pct": [
+          -4.562891218071263,
+          -1.0956431977907937
+        ],
+        "wilcoxon_p": 0.013671875,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "total_routing_objective": {
+        "harmonic_mean": 32.59118667225213,
+        "particular_mean": 33.49443936696326,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.026193640423457988,
+        "relative_change_pct": -2.619364042345799,
+        "ci95_pct": [
+          -4.56389375794913,
+          -0.6538173520914757
+        ],
+        "wilcoxon_p": 0.01953125,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "mean_decision_time_ms": {
+        "harmonic_mean": 60.73792930000461,
+        "particular_mean": 5.895307399998728,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 9.316086047293073,
+        "relative_change_pct": 931.6086047293073,
+        "ci95_pct": [
+          869.6196950534347,
+          995.6751927916185
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 0,
+        "ties": 0,
+        "losses": 10
+      }
+    },
+    "N42": {
+      "deadline_miss_rate": {
+        "harmonic_mean": 0.21666666666666665,
+        "particular_mean": 0.22222222222222218,
+        "effect_type": "absolute_difference",
+        "effect": -0.005555555555555547,
+        "absolute_difference_pp": -0.5555555555555547,
+        "ci95_pp": [
+          -2.2222222222222223,
+          1.1111111111111132
+        ],
+        "wilcoxon_p": 1.0,
+        "wins": 2,
+        "ties": 7,
+        "losses": 1
+      },
+      "p95_latency": {
+        "harmonic_mean": 4.433098751485293,
+        "particular_mean": 4.499652878659342,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.015416169372950577,
+        "relative_change_pct": -1.5416169372950577,
+        "ci95_pct": [
+          -3.1323865725366273,
+          -0.2822836301112833
+        ],
+        "wilcoxon_p": 0.037109375,
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      },
+      "mean_network_delay": {
+        "harmonic_mean": 1.3263004715976339,
+        "particular_mean": 1.347942270675912,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.012669185160943083,
+        "relative_change_pct": -1.2669185160943084,
+        "ci95_pct": [
+          -3.5689111965303457,
+          1.3370627236324069
+        ],
+        "wilcoxon_p": 0.232421875,
+        "wins": 8,
+        "ties": 0,
+        "losses": 2
+      },
+      "total_routing_objective": {
+        "harmonic_mean": 32.261964588399664,
+        "particular_mean": 32.642716476939434,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.00669350909071208,
+        "relative_change_pct": -0.669350909071208,
+        "ci95_pct": [
+          -3.4014409288341754,
+          2.4565675282305364
+        ],
+        "wilcoxon_p": 0.431640625,
+        "wins": 7,
+        "ties": 0,
+        "losses": 3
+      },
+      "mean_decision_time_ms": {
+        "harmonic_mean": 64.70870895000948,
+        "particular_mean": 10.470022499994986,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 5.1815610696709715,
+        "relative_change_pct": 518.1561069670971,
+        "ci95_pct": [
+          501.8745285562507,
+          533.8887371505347
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 0,
+        "ties": 0,
+        "losses": 10
+      }
+    },
+    "N60": {
+      "deadline_miss_rate": {
+        "harmonic_mean": 0.22777777777777777,
+        "particular_mean": 0.25555555555555554,
+        "effect_type": "absolute_difference",
+        "effect": -0.027777777777777783,
+        "absolute_difference_pp": -2.777777777777778,
+        "ci95_pp": [
+          -4.444444444444446,
+          -1.111111111111111
+        ],
+        "wilcoxon_p": 0.0625,
+        "wins": 5,
+        "ties": 5,
+        "losses": 0
+      },
+      "p95_latency": {
+        "harmonic_mean": 4.458614452655906,
+        "particular_mean": 4.476519970057741,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.0036452834343615134,
+        "relative_change_pct": -0.3645283434361513,
+        "ci95_pct": [
+          -1.3085042185152667,
+          0.6065698570598037
+        ],
+        "wilcoxon_p": 0.275390625,
+        "wins": 8,
+        "ties": 0,
+        "losses": 2
+      },
+      "mean_network_delay": {
+        "harmonic_mean": 1.419202745393011,
+        "particular_mean": 1.4604471922266755,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.024505686580290616,
+        "relative_change_pct": -2.4505686580290615,
+        "ci95_pct": [
+          -4.269110460122728,
+          -0.9780819282625572
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 10,
+        "ties": 0,
+        "losses": 0
+      },
+      "total_routing_objective": {
+        "harmonic_mean": 35.4639960302007,
+        "particular_mean": 36.582285188243915,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": -0.02576142556235288,
+        "relative_change_pct": -2.576142556235288,
+        "ci95_pct": [
+          -4.468227479667148,
+          -1.0732019905223493
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 10,
+        "ties": 0,
+        "losses": 0
+      },
+      "mean_decision_time_ms": {
+        "harmonic_mean": 70.71877488332348,
+        "particular_mean": 21.859402599998624,
+        "effect_type": "mean_per_seed_relative_change",
+        "effect": 2.2351780683543017,
+        "relative_change_pct": 223.51780683543018,
+        "ci95_pct": [
+          210.18944799920783,
+          239.67264263682813
+        ],
+        "wilcoxon_p": 0.001953125,
+        "wins": 0,
+        "ties": 0,
+        "losses": 10
+      }
+    }
+  },
+  "b2_ablation": {
+    "deadline_miss_rate": {
+      "harmonic_mean": 0.15555555555555553,
+      "particular_mean": 0.22777777777777777,
+      "effect_type": "absolute_difference",
+      "effect": -0.07222222222222223,
+      "absolute_difference_pp": -7.222222222222223,
+      "ci95_pp": [
+        -10.0,
+        -4.444444444444445
+      ],
+      "wilcoxon_p": 0.0078125,
+      "wins": 8,
+      "ties": 2,
+      "losses": 0
+    },
+    "p95_latency": {
+      "harmonic_mean": 4.323734258143757,
+      "particular_mean": 4.594983726744462,
+      "effect_type": "mean_per_seed_relative_change",
+      "effect": -0.05964899328234918,
+      "relative_change_pct": -5.964899328234918,
+      "ci95_pct": [
+        -8.498006960028109,
+        -3.047389246792631
+      ],
+      "wilcoxon_p": 0.009765625,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1
+    },
+    "mean_network_delay": {
+      "harmonic_mean": 1.0270794663763427,
+      "particular_mean": 1.3427620113137593,
+      "effect_type": "mean_per_seed_relative_change",
+      "effect": -0.23499743730123374,
+      "relative_change_pct": -23.499743730123374,
+      "ci95_pct": [
+        -25.713447999432137,
+        -21.651773880599276
+      ],
+      "wilcoxon_p": 0.001953125,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0
+    },
+    "total_routing_objective": {
+      "harmonic_mean": 25.039728518612296,
+      "particular_mean": 32.59118667225213,
+      "effect_type": "mean_per_seed_relative_change",
+      "effect": -0.23283821314611566,
+      "relative_change_pct": -23.283821314611565,
+      "ci95_pct": [
+        -25.783673923519423,
+        -21.361328569908636
+      ],
+      "wilcoxon_p": 0.001953125,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0
+    },
+    "mean_decision_time_ms": {
+      "harmonic_mean": 181.83178656666428,
+      "particular_mean": 60.73792930000461,
+      "effect_type": "mean_per_seed_relative_change",
+      "effect": 2.026263189033384,
+      "relative_change_pct": 202.62631890333842,
+      "ci95_pct": [
+        178.77272718301757,
+        228.92891717248068
+      ],
+      "wilcoxon_p": 0.001953125,
+      "wins": 0,
+      "ties": 0,
+      "losses": 10
+    },
+    "no_faces_intended_workflow_violations": 180,
+    "operational_intended_workflow_violations": 0,
+    "max_no_faces_residual": 3.06564223998579
+  },
+  "beta0_collapse": {
+    "deadline_miss_rate": {
+      "max_abs_difference": 0.0,
+      "exact": true
+    },
+    "p95_latency": {
+      "max_abs_difference": 0.0,
+      "exact": true
+    },
+    "mean_network_delay": {
+      "max_abs_difference": 0.0,
+      "exact": true
+    },
+    "total_routing_objective": {
+      "max_abs_difference": 0.0,
+      "exact": true
+    },
+    "mean_decision_time_ms": {
+      "max_abs_difference": 0.370694166690555,
+      "exact": false
+    }
+  },
+  "opportunity_association": {
+    "spearman_rho": 0.2416455408834659,
+    "p": 0.09090728268605097,
+    "n": 50
+  }
+}

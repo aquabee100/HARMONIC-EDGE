@@ -1,0 +1,256 @@
+{
+  "audit": "R5-A2 exact shortlist-size audit",
+  "seed_start": 903,
+  "n_seeds_per_regime": 5,
+  "shortlist_sizes": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "regimes": [
+    "nominal",
+    "tight",
+    "very_tight_loaded"
+  ],
+  "false_rejection_summary": {
+    "nominal": {
+      "false_rejections": 0,
+      "harmonic_feasible_placements": 1080,
+      "false_rejection_rate_harmonic_feasible": 0.0,
+      "instances_with_false_rejection": 0
+    },
+    "tight": {
+      "false_rejections": 10,
+      "harmonic_feasible_placements": 1080,
+      "false_rejection_rate_harmonic_feasible": 0.009259259259259259,
+      "instances_with_false_rejection": 3
+    },
+    "very_tight_loaded": {
+      "false_rejections": 162,
+      "harmonic_feasible_placements": 1028,
+      "false_rejection_rate_harmonic_feasible": 0.1575875486381323,
+      "instances_with_false_rejection": 5
+    }
+  },
+  "aggregate": {
+    "1": {
+      "n_instances": 15,
+      "overall_global_hit_rate": 0.9333333333333333,
+      "overall_top_L_inclusion_rate": 0.9333333333333333,
+      "mean_relative_gap": 4.848310117191465e-06,
+      "p95_relative_gap": 2.1817395527361515e-05,
+      "worst_relative_gap": 7.272465175787197e-05,
+      "additional_miss_cases": 0,
+      "per_regime": {
+        "nominal": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "tight": {
+          "n": 5,
+          "global_hit_rate": 0.8,
+          "top_L_inclusion_rate": 0.8,
+          "mean_relative_gap": 1.4544930351574395e-05,
+          "worst_relative_gap": 7.272465175787197e-05,
+          "additional_miss_cases": 0
+        },
+        "very_tight_loaded": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        }
+      },
+      "gates": {
+        "overall_global_hit_ge_98pct": false,
+        "each_regime_global_hit_ge_95pct": false,
+        "worst_gap_le_0_5pct": true,
+        "no_additional_miss": true,
+        "all_selected_certified": true
+      },
+      "passed": false
+    },
+    "2": {
+      "n_instances": 15,
+      "overall_global_hit_rate": 1.0,
+      "overall_top_L_inclusion_rate": 1.0,
+      "mean_relative_gap": 0.0,
+      "p95_relative_gap": 0.0,
+      "worst_relative_gap": 0.0,
+      "additional_miss_cases": 0,
+      "per_regime": {
+        "nominal": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "tight": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "very_tight_loaded": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        }
+      },
+      "gates": {
+        "overall_global_hit_ge_98pct": true,
+        "each_regime_global_hit_ge_95pct": true,
+        "worst_gap_le_0_5pct": true,
+        "no_additional_miss": true,
+        "all_selected_certified": true
+      },
+      "passed": true
+    },
+    "4": {
+      "n_instances": 15,
+      "overall_global_hit_rate": 1.0,
+      "overall_top_L_inclusion_rate": 1.0,
+      "mean_relative_gap": 0.0,
+      "p95_relative_gap": 0.0,
+      "worst_relative_gap": 0.0,
+      "additional_miss_cases": 0,
+      "per_regime": {
+        "nominal": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "tight": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "very_tight_loaded": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        }
+      },
+      "gates": {
+        "overall_global_hit_ge_98pct": true,
+        "each_regime_global_hit_ge_95pct": true,
+        "worst_gap_le_0_5pct": true,
+        "no_additional_miss": true,
+        "all_selected_certified": true
+      },
+      "passed": true
+    },
+    "8": {
+      "n_instances": 15,
+      "overall_global_hit_rate": 1.0,
+      "overall_top_L_inclusion_rate": 1.0,
+      "mean_relative_gap": 0.0,
+      "p95_relative_gap": 0.0,
+      "worst_relative_gap": 0.0,
+      "additional_miss_cases": 0,
+      "per_regime": {
+        "nominal": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "tight": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "very_tight_loaded": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        }
+      },
+      "gates": {
+        "overall_global_hit_ge_98pct": true,
+        "each_regime_global_hit_ge_95pct": true,
+        "worst_gap_le_0_5pct": true,
+        "no_additional_miss": true,
+        "all_selected_certified": true
+      },
+      "passed": true
+    },
+    "16": {
+      "n_instances": 15,
+      "overall_global_hit_rate": 1.0,
+      "overall_top_L_inclusion_rate": 1.0,
+      "mean_relative_gap": 0.0,
+      "p95_relative_gap": 0.0,
+      "worst_relative_gap": 0.0,
+      "additional_miss_cases": 0,
+      "per_regime": {
+        "nominal": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "tight": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        },
+        "very_tight_loaded": {
+          "n": 5,
+          "global_hit_rate": 1.0,
+          "top_L_inclusion_rate": 1.0,
+          "mean_relative_gap": 0.0,
+          "worst_relative_gap": 0.0,
+          "additional_miss_cases": 0
+        }
+      },
+      "gates": {
+        "overall_global_hit_ge_98pct": true,
+        "each_regime_global_hit_ge_95pct": true,
+        "worst_gap_le_0_5pct": true,
+        "no_additional_miss": true,
+        "all_selected_certified": true
+      },
+      "passed": true
+    }
+  },
+  "smallest_passing_shortlist": 2,
+  "any_shortlist_passed": true
+}

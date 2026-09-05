@@ -1,0 +1,11 @@
+edge_id,tail,head,label,B2_face0,B2_face1,graph_transport,workflow_cycle,canonical_feasible_flow,minimum_norm_particular
+0,0,4,FIT401->IP router,0.0,0.0,1.0,0.0,1.0,0.3666666666666667
+1,4,1,IP router->edge controller,0.0,0.0,1.0,0.0,1.0,0.3666666666666669
+2,0,5,FIT401->authenticated gateway,1.0,0.0,0.0,0.15,0.15,0.5166666666666666
+3,5,1,authenticated gateway->edge controller,1.0,0.0,0.0,0.15,0.15,0.5166666666666668
+4,1,2,edge controller->UV401 gateway,1.0,-1.0,0.0,0.15,0.15,-0.04999999999999856
+5,2,3,UV401 gateway->PLC acknowledgement,1.0,0.0,0.0,0.15,0.15,-0.11666666666666782
+6,3,0,PLC acknowledgement->FIT401 gateway,1.0,0.0,0.0,0.15,0.15,-0.11666666666666665
+7,1,6,edge controller->P5 coordinator,0.0,1.0,0.0,0.0,0.0,-0.06666666666666661
+8,6,7,P5 coordinator->MV501 gateway,0.0,1.0,0.0,0.0,0.0,-0.06666666666666432
+9,7,2,MV501 gateway->UV401 gateway,0.0,1.0,0.0,0.0,0.0,-0.06666666666666775

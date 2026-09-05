@@ -1,0 +1,102 @@
+{
+  "rows": 140,
+  "config": {
+    "conditions": [
+      [
+        "N30",
+        0,
+        "operational"
+      ],
+      [
+        "N30",
+        5,
+        "operational"
+      ],
+      [
+        "N30",
+        10,
+        "operational"
+      ],
+      [
+        "N30",
+        15,
+        "operational"
+      ],
+      [
+        "N42",
+        5,
+        "operational"
+      ],
+      [
+        "N60",
+        5,
+        "operational"
+      ],
+      [
+        "N30",
+        null,
+        "no_faces"
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "methods": [
+      "particular",
+      "harmonic"
+    ],
+    "active_workflows": 4,
+    "hot_workflows": [
+      0,
+      1
+    ],
+    "load": 1.0,
+    "overlap": "high",
+    "scales": {
+      "N30": {
+        "name": "N30",
+        "rows": 5,
+        "cols": 6,
+        "n_servers": 6,
+        "n_tasks": 18
+      },
+      "N42": {
+        "name": "N42",
+        "rows": 6,
+        "cols": 7,
+        "n_servers": 8,
+        "n_tasks": 18
+      },
+      "N60": {
+        "name": "N60",
+        "rows": 6,
+        "cols": 10,
+        "n_servers": 10,
+        "n_tasks": 18
+      }
+    },
+    "engine": {
+      "batch_size": 3,
+      "routing_window": 1.5,
+      "candidate_pool": 3,
+      "max_coordinate_passes": 1,
+      "deadline_penalty": 8.0,
+      "weight_network": 0.25,
+      "weight_energy": 0.02,
+      "backlog_cost": 1.0,
+      "congestion_weight": 1.0,
+      "control_fraction": 0.15
+    }
+  },
+  "config_hash": "65dd303fede3bba9",
+  "release_hash": "365f77c1de33b14f"
+}

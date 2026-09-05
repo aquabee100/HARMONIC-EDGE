@@ -1,0 +1,87 @@
+{
+  "stage": "R5-A6",
+  "decision": "PASS",
+  "validation": {
+    "N30": {
+      "n_pairs": 30,
+      "wall_deadline_miss_rate_effect": -0.37037037037037,
+      "wall_p95_latency_effect": -1.215845299898703,
+      "wall_mean_latency_effect": -1.3175323637369996,
+      "mean_network_delay_effect": -5.515831109607219,
+      "total_realised_objective_effect": -1.9038140656032498,
+      "particular_median_decision_ms": 1.613055999920713,
+      "harmonic_median_decision_ms": 9.224403666545793,
+      "harmonic_p95_decision_ms": 11.296832025042626,
+      "particular_split_runs": 0,
+      "harmonic_split_runs": 0
+    },
+    "N60": {
+      "n_pairs": 30,
+      "wall_deadline_miss_rate_effect": -0.185185185185185,
+      "wall_p95_latency_effect": -0.48575069359123063,
+      "wall_mean_latency_effect": -0.659906837864844,
+      "mean_network_delay_effect": -4.803967696671128,
+      "total_realised_objective_effect": -1.0658322861558764,
+      "particular_median_decision_ms": 8.38133466686486,
+      "harmonic_median_decision_ms": 19.357567583483615,
+      "harmonic_p95_decision_ms": 20.824036641670318,
+      "particular_split_runs": 0,
+      "harmonic_split_runs": 0
+    }
+  },
+  "seed1106_certificate": {
+    "placements": 1000,
+    "invariant_blocked": 1000,
+    "nonblocked_projected_feasible": 0,
+    "all_certified_infeasible": true,
+    "max_overload": 0.3466557176481224,
+    "critical_edge_index": 0,
+    "critical_edge": [
+      0,
+      21
+    ],
+    "critical_harmonic_row_norm": 1.5003369422151843e-16,
+    "elapsed_s": 0.04720028700103285
+  },
+  "small_audit": {
+    "n_placements": 1944,
+    "n_invariant_blocked": 0,
+    "false_positive_feasible": 0,
+    "certificate_precision": 1.0,
+    "by_regime": {
+      "nominal": {
+        "placements": 648,
+        "blocked": 0,
+        "false_positive_feasible": 0
+      },
+      "tight": {
+        "placements": 648,
+        "blocked": 0,
+        "false_positive_feasible": 0
+      },
+      "very_tight_loaded": {
+        "placements": 648,
+        "blocked": 0,
+        "false_positive_feasible": 0
+      }
+    },
+    "gate_no_false_positive": true
+  },
+  "feasible_batch_identity": {
+    "rows": 40,
+    "placement_identity": 40,
+    "batch_size_identity": 40
+  },
+  "gates": {
+    "all_1000_seed1106_placements_certified_infeasible": true,
+    "seed1106_recovered_without_dropping_tasks": true,
+    "fresh_irregular_all_runs_complete": true,
+    "fresh_irregular_zero_capacity_violations": true,
+    "fresh_irregular_zero_workflow_violations": true,
+    "fresh_irregular_max_equality_below_1e8": true,
+    "fresh_irregular_p95_decision_below_1s": true,
+    "feasible_batch_placement_identity": true,
+    "all_tests_115": true,
+    "all_pass": true
+  }
+}

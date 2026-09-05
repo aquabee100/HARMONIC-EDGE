@@ -1,0 +1,9 @@
+{
+  "n_instances": 100,
+  "global_hit_rate": 0.97,
+  "mean_relative_gap": 0.00029645306339089086,
+  "median_relative_gap": 0.0,
+  "p95_relative_gap": 0.0,
+  "max_relative_gap": 0.016929018748667226,
+  "extra_miss_cases": 0
+}

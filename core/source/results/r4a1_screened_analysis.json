@@ -1,0 +1,157 @@
+{
+  "campaign": {
+    "rows": 120,
+    "seeds_per_scale": 30
+  },
+  "scales": {
+    "N30": {
+      "n_pairs": 30,
+      "effects": {
+        "execution_deadline_miss_rate": {
+          "mean": -1.4814814814814812,
+          "ci_low": -2.5925925925925926,
+          "ci_high": -0.5555555555555554,
+          "wins": 7,
+          "ties": 23,
+          "losses": 0,
+          "unit": "pp"
+        },
+        "execution_p95_latency": {
+          "mean": -0.3493296897773242,
+          "ci_low": -0.8815866742172274,
+          "ci_high": 0.2783524485499268,
+          "wins": 26,
+          "ties": 0,
+          "losses": 4,
+          "unit": "%"
+        },
+        "execution_mean_latency": {
+          "mean": -1.2244820300039918,
+          "ci_low": -1.5434530158215156,
+          "ci_high": -0.9348372254495194,
+          "wins": 29,
+          "ties": 0,
+          "losses": 1,
+          "unit": "%"
+        },
+        "wall_deadline_miss_rate": {
+          "mean": -1.4814814814814812,
+          "ci_low": -2.5925925925925926,
+          "ci_high": -0.5555555555555554,
+          "wins": 7,
+          "ties": 23,
+          "losses": 0,
+          "unit": "pp"
+        },
+        "wall_p95_latency": {
+          "mean": -0.23924983264006816,
+          "ci_low": -0.763827959626805,
+          "ci_high": 0.3983560548237819,
+          "wins": 24,
+          "ties": 0,
+          "losses": 6,
+          "unit": "%"
+        },
+        "wall_mean_latency": {
+          "mean": -1.0391734431238069,
+          "ci_low": -1.3520197079491538,
+          "ci_high": -0.7553907204859245,
+          "wins": 29,
+          "ties": 0,
+          "losses": 1,
+          "unit": "%"
+        }
+      },
+      "timing": {
+        "harmonic_mean_decision_ms": 10.945906811123981,
+        "particular_mean_decision_ms": 3.054222438888449,
+        "incremental_mean_decision_ms": 7.891684372235533,
+        "harmonic_p95_batch_decision_ms_mean": 20.450417800018766,
+        "harmonic_mean_basis_ms": 25.983795166651664,
+        "harmonic_mean_routing_solve_ms": 7.838398111111171
+      },
+      "feasibility": {
+        "capacity_violations": 0,
+        "workflow_violations": 0,
+        "max_capacity_violation": 0.0,
+        "max_equality_violation": 2.2050020324122862e-14
+      },
+      "gate_pass": true
+    },
+    "N60": {
+      "n_pairs": 30,
+      "effects": {
+        "execution_deadline_miss_rate": {
+          "mean": -1.4814814814814814,
+          "ci_low": -2.592592592592593,
+          "ci_high": -0.5555555555555556,
+          "wins": 7,
+          "ties": 23,
+          "losses": 0,
+          "unit": "pp"
+        },
+        "execution_p95_latency": {
+          "mean": -1.949549747495003,
+          "ci_low": -3.3501133977553295,
+          "ci_high": -0.9210420184999747,
+          "wins": 27,
+          "ties": 0,
+          "losses": 3,
+          "unit": "%"
+        },
+        "execution_mean_latency": {
+          "mean": -1.7131069279618063,
+          "ci_low": -2.2493623574991894,
+          "ci_high": -1.2220149583542135,
+          "wins": 29,
+          "ties": 0,
+          "losses": 1,
+          "unit": "%"
+        },
+        "wall_deadline_miss_rate": {
+          "mean": -0.9259259259259259,
+          "ci_low": -2.222222222222222,
+          "ci_high": 0.1851851851851851,
+          "wins": 6,
+          "ties": 22,
+          "losses": 2,
+          "unit": "pp"
+        },
+        "wall_p95_latency": {
+          "mean": -1.5286762537857874,
+          "ci_low": -2.8509715572243213,
+          "ci_high": -0.5068269860495852,
+          "wins": 21,
+          "ties": 0,
+          "losses": 9,
+          "unit": "%"
+        },
+        "wall_mean_latency": {
+          "mean": -1.1421897582811316,
+          "ci_low": -1.6661663796096775,
+          "ci_high": -0.655596280430378,
+          "wins": 24,
+          "ties": 0,
+          "losses": 6,
+          "unit": "%"
+        }
+      },
+      "timing": {
+        "harmonic_mean_decision_ms": 27.08144920554913,
+        "particular_mean_decision_ms": 3.814136766655136,
+        "incremental_mean_decision_ms": 23.267312438894002,
+        "harmonic_p95_batch_decision_ms_mean": 69.73103072497793,
+        "harmonic_mean_basis_ms": 44.85929040000277,
+        "harmonic_mean_routing_solve_ms": 24.108804344449354
+      },
+      "feasibility": {
+        "capacity_violations": 0,
+        "workflow_violations": 0,
+        "max_capacity_violation": 0.0,
+        "max_equality_violation": 1.0524148865214184e-14
+      },
+      "gate_pass": true
+    }
+  },
+  "overall_gate_pass": true
+}

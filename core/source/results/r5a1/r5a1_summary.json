@@ -1,0 +1,81 @@
+{
+  "audit": "R5-A1 screening-feasibility and candidate-truncation audit",
+  "spec": {
+    "name": "S16",
+    "rows": 4,
+    "cols": 4,
+    "beta_1": 3,
+    "K": 3,
+    "n_servers": 6
+  },
+  "regimes": {
+    "nominal": [
+      1.0,
+      1.0,
+      false
+    ],
+    "tight": [
+      0.72,
+      0.86,
+      false
+    ],
+    "very_tight_loaded": [
+      0.58,
+      0.78,
+      true
+    ]
+  },
+  "aggregate": {
+    "nominal": {
+      "instances": 3,
+      "false_rejections": 0,
+      "harmonic_feasible_placements": 648,
+      "false_rejection_rate_harmonic_feasible": 0.0,
+      "instances_with_false_rejection": 0,
+      "top3_global_hit_rate": 0.6666666666666666,
+      "top3_mean_relative_gap": 0.066602647536453,
+      "top3_worst_relative_gap": 0.199807942609359,
+      "r5_global_hit_rate": 1.0,
+      "r5_mean_relative_gap": -8.685736612355398e-09,
+      "r5_worst_relative_gap": 1.856599026317713e-08,
+      "r5_mean_decision_time_ms": 58.37483766663354
+    },
+    "tight": {
+      "instances": 3,
+      "false_rejections": 3,
+      "harmonic_feasible_placements": 648,
+      "false_rejection_rate_harmonic_feasible": 0.004629629629629629,
+      "instances_with_false_rejection": 3,
+      "top3_global_hit_rate": 0.6666666666666666,
+      "top3_mean_relative_gap": 0.005171899568859978,
+      "top3_worst_relative_gap": 0.015515698706579935,
+      "r5_global_hit_rate": 1.0,
+      "r5_mean_relative_gap": 3.437361357005357e-08,
+      "r5_worst_relative_gap": 7.998717348098662e-08,
+      "r5_mean_decision_time_ms": 58.84471633347251
+    },
+    "very_tight_loaded": {
+      "instances": 3,
+      "false_rejections": 107,
+      "harmonic_feasible_placements": 630,
+      "false_rejection_rate_harmonic_feasible": 0.16984126984126985,
+      "instances_with_false_rejection": 3,
+      "top3_global_hit_rate": 1.0,
+      "top3_mean_relative_gap": 0.0,
+      "top3_worst_relative_gap": 0.0,
+      "r5_global_hit_rate": 1.0,
+      "r5_mean_relative_gap": 3.427752603342743e-08,
+      "r5_worst_relative_gap": 8.45100314031881e-08,
+      "r5_mean_decision_time_ms": 153.69693733343107
+    }
+  },
+  "gates": {
+    "no_particular_feasible_harmonic_infeasible": true,
+    "screen_false_rejection_negligible": false,
+    "top3_global_hit_at_least_95pct": false,
+    "top3_worst_gap_below_0_5pct": false,
+    "r5_global_hit_at_least_95pct": true,
+    "r5_worst_gap_below_0_5pct": true
+  },
+  "all_gates_passed": false
+}

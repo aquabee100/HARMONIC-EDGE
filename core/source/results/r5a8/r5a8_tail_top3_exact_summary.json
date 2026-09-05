@@ -1,0 +1,20 @@
+{
+  "nominal": {
+    "n": 20,
+    "hits": 20,
+    "max_rank": 2,
+    "max_gap_pct": 0.0
+  },
+  "tight": {
+    "n": 20,
+    "hits": 20,
+    "max_rank": 3,
+    "max_gap_pct": 0.0
+  },
+  "very_tight_loaded": {
+    "n": 20,
+    "hits": 20,
+    "max_rank": 2,
+    "max_gap_pct": 0.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "wustl",
+  "n_windows": 250,
+  "strata": {
+    "normal": 136,
+    "attack": 114
+  },
+  "activity_range": [
+    0.0,
+    1.0
+  ],
+  "stress_range": [
+    0.0,
+    1.0
+  ]
+}

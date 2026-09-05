@@ -1,0 +1,5 @@
+comparator,n_scenarios,mean_paired_mean_latency_improvement_pct,median_paired_mean_latency_improvement_pct,mean_paired_max_latency_improvement_pct,wins_ties_losses_mean_latency,hc_total_deadline_misses,baseline_total_deadline_misses
+DATA-MSGA,30,4.305555019470583,4.726724077655294,2.5525565037200937,23/5/2,22,40
+MH-MT-PCO,30,1.7398516794304493,0.0,4.951458546149474,13/12/5,22,28
+TORS,30,5.842810185978481,6.148864886584573,3.5003861335277318,29/0/1,22,45
+Max-Min,30,4.396700108178289,2.5521046713237503,1.7025890917744562,23/6/1,22,38

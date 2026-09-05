@@ -1,0 +1,52 @@
+{
+  "all_anytime_certificates_valid": true,
+  "all_bounds_valid": true,
+  "all_deterministic": true,
+  "all_exact_mode_optimal": true,
+  "all_feasibility_certificates_valid": true,
+  "all_placement_hits": true,
+  "audit": "HARMONIC-COOP R6-M2 certified-search audit",
+  "instances": 9,
+  "max_capacity_violation": 0.0,
+  "max_equality_violation": 4.445081918678522e-15,
+  "max_relative_objective_gap": 0.0,
+  "mean_complete_evaluation_reduction_pct": 93.67283950617285,
+  "mean_oracle_time_s": 1.595354208666666,
+  "mean_search_time_s": 0.367007202222221,
+  "median_complete_evaluation_reduction_pct": 93.98148148148148,
+  "min_complete_evaluation_reduction_pct": 83.7962962962963,
+  "passed": true,
+  "placement_hits": 9,
+  "regimes": {
+    "nominal": {
+      "instances": 3,
+      "mean_complete_evaluation_reduction_pct": 95.21604938271605,
+      "mean_complete_evaluations": 10.333333333333334,
+      "mean_expanded_nodes": 4.666666666666667,
+      "mean_pruned_by_bound": 205.66666666666666,
+      "mean_pruned_by_invariant": 0.0,
+      "mean_pruned_by_queue": 0.0,
+      "placement_hits": 3
+    },
+    "tight": {
+      "instances": 3,
+      "mean_complete_evaluation_reduction_pct": 91.20370370370371,
+      "mean_complete_evaluations": 19.0,
+      "mean_expanded_nodes": 13.666666666666666,
+      "mean_pruned_by_bound": 197.0,
+      "mean_pruned_by_invariant": 0.0,
+      "mean_pruned_by_queue": 0.0,
+      "placement_hits": 3
+    },
+    "very_tight_loaded": {
+      "instances": 3,
+      "mean_complete_evaluation_reduction_pct": 94.59876543209877,
+      "mean_complete_evaluations": 11.666666666666666,
+      "mean_expanded_nodes": 7.333333333333333,
+      "mean_pruned_by_bound": 198.33333333333334,
+      "mean_pruned_by_invariant": 0.0,
+      "mean_pruned_by_queue": 0.0,
+      "placement_hits": 3
+    }
+  }
+}

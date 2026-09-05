@@ -1,0 +1,5 @@
+family,variant,regime,seed,K,n_servers,placement,objective,decision_time_s,n_routing_solves,complete_evaluations,expanded_nodes,generated_nodes,pruned_by_bound,pruned_by_queue,pruned_by_invariant,max_open_nodes,certified_gap,certified_optimal,certified_timed_out,capacity_violation,equality_violation,n_invariant_edges
+queue_stress,Queue LP on,queue_hall,1030,4,4,0;3;15;12,18.24790356383879,0.04225076700004138,6,5,13,13,0,0,0,4,0.0,1,0,0.0,1.6341831740040965e-15,
+queue_stress,Queue LP off,queue_hall,1030,4,4,0;3;15;12,18.24790356383879,0.022080755999922985,6,5,13,13,0,0,0,4,0.0,1,0,0.0,1.6341831740040965e-15,
+invariant_stress,Invariant certificate on,bridge_capacity,1030,3,4,6;9;8,14.671591267475671,0.30722386499974164,28,26,41,69,0,0,28,14,0.0,1,0,0.0,4.993078113787469e-15,4.0
+invariant_stress,Invariant certificate off,bridge_capacity,1030,3,4,6;9;8,14.671591267475671,12.584931777999827,108,66,85,85,0,0,0,24,0.0,1,0,0.0,4.993078113787469e-15,4.0

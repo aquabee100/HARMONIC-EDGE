@@ -1,0 +1,81 @@
+{
+  "audit": "R5-A1 screening-feasibility and candidate-truncation audit",
+  "spec": {
+    "name": "S16",
+    "rows": 4,
+    "cols": 4,
+    "beta_1": 3,
+    "K": 3,
+    "n_servers": 6
+  },
+  "regimes": {
+    "nominal": [
+      1.0,
+      1.0,
+      false
+    ],
+    "tight": [
+      0.72,
+      0.86,
+      false
+    ],
+    "very_tight_loaded": [
+      0.58,
+      0.78,
+      true
+    ]
+  },
+  "aggregate": {
+    "nominal": {
+      "instances": 1,
+      "false_rejections": 0,
+      "harmonic_feasible_placements": 216,
+      "false_rejection_rate_harmonic_feasible": 0.0,
+      "instances_with_false_rejection": 0,
+      "top3_global_hit_rate": 1.0,
+      "top3_mean_relative_gap": 0.0,
+      "top3_worst_relative_gap": 0.0,
+      "r5_global_hit_rate": 1.0,
+      "r5_mean_relative_gap": -1.3350595305873657e-08,
+      "r5_worst_relative_gap": -1.3350595305873657e-08,
+      "r5_mean_decision_time_ms": 63.73246700013624
+    },
+    "tight": {
+      "instances": 1,
+      "false_rejections": 0,
+      "harmonic_feasible_placements": 216,
+      "false_rejection_rate_harmonic_feasible": 0.0,
+      "instances_with_false_rejection": 0,
+      "top3_global_hit_rate": 1.0,
+      "top3_mean_relative_gap": 0.0,
+      "top3_worst_relative_gap": 0.0,
+      "r5_global_hit_rate": 1.0,
+      "r5_mean_relative_gap": -4.500379825172396e-08,
+      "r5_worst_relative_gap": -4.500379825172396e-08,
+      "r5_mean_decision_time_ms": 59.85163800005466
+    },
+    "very_tight_loaded": {
+      "instances": 1,
+      "false_rejections": 3,
+      "harmonic_feasible_placements": 215,
+      "false_rejection_rate_harmonic_feasible": 0.013953488372093023,
+      "instances_with_false_rejection": 1,
+      "top3_global_hit_rate": 1.0,
+      "top3_mean_relative_gap": 0.0,
+      "top3_worst_relative_gap": 0.0,
+      "r5_global_hit_rate": 1.0,
+      "r5_mean_relative_gap": -1.537732928027207e-07,
+      "r5_worst_relative_gap": -1.537732928027207e-07,
+      "r5_mean_decision_time_ms": 101.34697200010123
+    }
+  },
+  "gates": {
+    "no_particular_feasible_harmonic_infeasible": true,
+    "screen_false_rejection_negligible": false,
+    "top3_global_hit_at_least_95pct": true,
+    "top3_worst_gap_below_0_5pct": true,
+    "r5_global_hit_at_least_95pct": true,
+    "r5_worst_gap_below_0_5pct": true
+  },
+  "all_gates_passed": false
+}

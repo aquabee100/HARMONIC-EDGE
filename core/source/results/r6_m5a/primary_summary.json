@@ -1,0 +1,50 @@
+{
+  "summary": [
+    {
+      "scale": "N30",
+      "all_8_lower_mean_base_score": true,
+      "all_8_base_score_ci_below_zero": true,
+      "closest_baseline": "mhmt_pco_sahni2021",
+      "closest_score_effect_pct": -2.048191867426034,
+      "closest_score_ci": [
+        -2.84886314236013,
+        -1.224273953037731
+      ],
+      "network_delay_baselines_beaten_mean": 7,
+      "network_delay_baselines_ci_below_zero": 6,
+      "mean_decision_ms": 562.7234381998884,
+      "median_decision_ms": 539.9130887500785,
+      "max_certified_gap": 0.3361837919272682,
+      "mean_certified_gap": 0.06540788590627114,
+      "mean_complete_evaluations": 20.6,
+      "capacity_violations": 0,
+      "workflow_violations": 0,
+      "max_equality_violation": 2.0002522314264723e-14
+    },
+    {
+      "scale": "N60",
+      "all_8_lower_mean_base_score": true,
+      "all_8_base_score_ci_below_zero": true,
+      "closest_baseline": "data_msga_sahni2019",
+      "closest_score_effect_pct": -2.531798251300948,
+      "closest_score_ci": [
+        -3.4792711721435703,
+        -1.612535373446575
+      ],
+      "network_delay_baselines_beaten_mean": 7,
+      "network_delay_baselines_ci_below_zero": 7,
+      "mean_decision_ms": 1317.2545762499797,
+      "median_decision_ms": 1306.3810874162605,
+      "max_certified_gap": 0.2772740059624896,
+      "mean_certified_gap": 0.1233251963986896,
+      "mean_complete_evaluations": 16.2,
+      "capacity_violations": 0,
+      "workflow_violations": 0,
+      "max_equality_violation": 1.0812082890431668e-14
+    }
+  ],
+  "total_rows": 180,
+  "all_capacity_violations": 0,
+  "all_workflow_violations": 0,
+  "max_equality_violation": 2.008316631746713e-14
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "campaign": "Synthetic N30/N60",
+    "workload_source": "Seeded modeled IIoT micro-batches",
+    "one_skeleton_source": "Modeled grid communication graph",
+    "face_attachment_source": "Engineer-registered modeled grid-cell workflow faces",
+    "signature_magnitude_source": "Precommitted normalized control fraction sweep",
+    "evidence_class": "fully modeled mechanism experiment",
+    "permitted_claim": "workflow-signature-constrained synthetic evaluation",
+    "prohibited_claim": "physical plant deployment or externally protocol-approved face reconstruction"
+  },
+  {
+    "campaign": "Fixed-skeleton topology controls",
+    "workload_source": "Paired seeded modeled tasks",
+    "one_skeleton_source": "Fixed modeled grid one-skeleton",
+    "face_attachment_source": "Nested modeled operational faces",
+    "signature_magnitude_source": "Precommitted normalized control fraction",
+    "evidence_class": "controlled topology mechanism experiment",
+    "permitted_claim": "fixed-one-skeleton topology-dependent action evidence",
+    "prohibited_claim": "proof that a specific real plant uses these exact faces"
+  },
+  {
+    "campaign": "Alibaba",
+    "workload_source": "Alibaba 2021 production call/load trace",
+    "one_skeleton_source": "Modeled communication graph",
+    "face_attachment_source": "Modeled workflow-face attachment informed by trace dependencies",
+    "signature_magnitude_source": "Exogenous modeled payload/control ratio",
+    "evidence_class": "production-workload trace-driven simulation",
+    "permitted_claim": "trace-driven workload validation of the frozen model",
+    "prohibited_claim": "Alibaba physical-network or protocol-face validation"
+  },
+  {
+    "campaign": "SWaT",
+    "workload_source": "SWaT historian activity and documented logical roles",
+    "one_skeleton_source": "Modeled communication graph",
+    "face_attachment_source": "Modeled faces informed by sensor/actuator process context",
+    "signature_magnitude_source": "Exogenous modeled payload/control ratio",
+    "evidence_class": "industrial-activity trace-driven simulation",
+    "permitted_claim": "industrial-context trace-driven validation",
+    "prohibited_claim": "reconstruction of the physical SWaT network or complete protocol conformance"
+  },
+  {
+    "campaign": "UV worked example",
+    "workload_source": "Pedagogical SWaT-inspired logical transaction",
+    "one_skeleton_source": "Explicit illustrative graph",
+    "face_attachment_source": "Explicit illustrative overlapping faces",
+    "signature_magnitude_source": "Illustrative normalized control/acknowledgement fraction",
+    "evidence_class": "worked semantic example",
+    "permitted_claim": "demonstration of the face-integral invariant",
+    "prohibited_claim": "measured SWaT communication transaction or packet-order guarantee"
+  }
+]

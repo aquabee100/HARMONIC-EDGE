@@ -1,0 +1,4 @@
+scale,regime,seed,both_feasible,particular_infeasible_harmonic_feasible,both_infeasible,particular_feasible_harmonic_infeasible,total_placements,harmonic_feasible_placements,screen_false_rejection_rate_all_placements,screen_false_rejection_rate_harmonic_feasible,best_all_placement,best_top3_placement,top3_global_hit,top3_relative_gap,top3_candidate_product_size,r5_selected_placement,r5_global_hit,r5_relative_gap,r5_decision_time_ms,r5_n_screening_and_final_solves
+S16,nominal,903,216,0,0,0,216,216,0.0,0.0,8;0;3,8;0;3,1,0.0,27,8;0;3,1,-1.3350595305873657e-08,63.73246700013624,225
+S16,tight,903,216,0,0,0,216,216,0.0,0.0,0;8;3,0;8;3,1,0.0,27,0;8;3,1,-4.500379825172396e-08,59.85163800005466,225
+S16,very_tight_loaded,903,212,3,1,0,216,215,0.013888888888888888,0.013953488372093023,8;0;3,8;0;3,1,0.0,27,8;0;3,1,-1.537732928027207e-07,101.34697200010123,225

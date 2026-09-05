@@ -1,0 +1,17 @@
+{
+  "robustness_rows": 130,
+  "robustness_proposed_runs": 65,
+  "robustness_objective_favorable_cells": 8,
+  "robustness_network_favorable_cells": 8,
+  "robustness_execution_p95_favorable_cells": 8,
+  "topology_beta0_exact_collapse": true,
+  "external_n30_dataset_seed_pairs": 15,
+  "external_objective_favorable_dataset_scale_cells": 10,
+  "capacity_violations": 0,
+  "workflow_violations": 0,
+  "max_equality_residual": 2.197608529987213e-14,
+  "robustness_mean_decision_time_ms_N30": 872.7512339333392,
+  "robustness_mean_decision_time_ms_N60": 1298.5347959932794,
+  "external_mean_decision_time_ms_N30": 210.96353336208387,
+  "external_mean_decision_time_ms_N60": 410.6206453505336
+}

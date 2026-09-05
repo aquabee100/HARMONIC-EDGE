@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "case_id": "very_tight_loaded_seed902__tors_li2025",
+  "scenario_id": "very_tight_loaded_seed902",
+  "regime": "very_tight_loaded",
+  "seed": 902,
+  "method": "tors_li2025",
+  "method_label": "TORS",
+  "coordinate_passes": 0,
+  "decision_time_model_s": 0.28457854446768177,
+  "decision_time_s": 0.008922237990191206,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    0,
+    8,
+    7
+  ],
+  "beta_1": 3,
+  "model_objective": 20.6117827424524,
+  "model_realised_objective": 20.6117827424524,
+  "capacity_violation": 0.0,
+  "equality_violation": 2.023467378743888e-15,
+  "max_workflow_violation": 1.8681481879722793e-15,
+  "registered_feasible": true,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Predeclared Phase-2 comparison. Placement is selected by the frozen method adaptation; the selected placement is then routed through the common registered node-face harmonic response before ns-3 packet-service replay."
+}

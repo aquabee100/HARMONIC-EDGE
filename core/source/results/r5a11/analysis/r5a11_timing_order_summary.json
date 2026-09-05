@@ -1,0 +1,70 @@
+[
+  {
+    "scale": "N30",
+    "method": "harmonic",
+    "first_mean_ms": 11.229466866764898,
+    "second_mean_ms": 10.902074699940083,
+    "relative_second_vs_first_pct": -2.9154738217695417,
+    "placement_signature_matches": 10,
+    "n": 10
+  },
+  {
+    "scale": "N30",
+    "method": "particular",
+    "first_mean_ms": 1.6906673334839677,
+    "second_mean_ms": 2.1313338500476675,
+    "relative_second_vs_first_pct": 26.064649611205056,
+    "placement_signature_matches": 9,
+    "n": 10
+  },
+  {
+    "scale": "N60",
+    "method": "harmonic",
+    "first_mean_ms": 20.194787866482027,
+    "second_mean_ms": 20.271813166679443,
+    "relative_second_vs_first_pct": 0.3814117816273656,
+    "placement_signature_matches": 10,
+    "n": 10
+  },
+  {
+    "scale": "N60",
+    "method": "particular",
+    "first_mean_ms": 9.637224399981886,
+    "second_mean_ms": 9.803498049889942,
+    "relative_second_vs_first_pct": 1.725327158599411,
+    "placement_signature_matches": 10,
+    "n": 10
+  },
+  {
+    "scale": "N30",
+    "method": "paired_wall_p95",
+    "order_id": 0,
+    "effect_pct": -0.7817788032606614,
+    "wins": 7,
+    "losses": 3
+  },
+  {
+    "scale": "N30",
+    "method": "paired_wall_p95",
+    "order_id": 1,
+    "effect_pct": -0.7535878039358055,
+    "wins": 7,
+    "losses": 3
+  },
+  {
+    "scale": "N60",
+    "method": "paired_wall_p95",
+    "order_id": 0,
+    "effect_pct": -0.6090352707716052,
+    "wins": 7,
+    "losses": 3
+  },
+  {
+    "scale": "N60",
+    "method": "paired_wall_p95",
+    "order_id": 1,
+    "effect_pct": -0.60389197333567,
+    "wins": 7,
+    "losses": 3
+  }
+]

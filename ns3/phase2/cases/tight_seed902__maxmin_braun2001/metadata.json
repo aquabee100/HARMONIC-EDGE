@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "case_id": "tight_seed902__maxmin_braun2001",
+  "scenario_id": "tight_seed902",
+  "regime": "tight",
+  "seed": 902,
+  "method": "maxmin_braun2001",
+  "method_label": "Max-Min",
+  "coordinate_passes": 0,
+  "decision_time_model_s": 0.28457854446768177,
+  "decision_time_s": 0.005137764994287863,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    0,
+    8,
+    7
+  ],
+  "beta_1": 3,
+  "model_objective": 13.400118417074287,
+  "model_realised_objective": 13.400118417074287,
+  "capacity_violation": 0.0,
+  "equality_violation": 2.020719802407352e-15,
+  "max_workflow_violation": 1.8556449810830056e-15,
+  "registered_feasible": true,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Predeclared Phase-2 comparison. Placement is selected by the frozen method adaptation; the selected placement is then routed through the common registered node-face harmonic response before ns-3 packet-service replay."
+}

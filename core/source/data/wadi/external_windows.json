@@ -1,0 +1,16 @@
+{
+  "dataset": "wadi",
+  "n_windows": 250,
+  "strata": {
+    "normal": 160,
+    "attack": 90
+  },
+  "activity_range": [
+    0.0,
+    1.0
+  ],
+  "stress_range": [
+    0.0,
+    1.0
+  ]
+}

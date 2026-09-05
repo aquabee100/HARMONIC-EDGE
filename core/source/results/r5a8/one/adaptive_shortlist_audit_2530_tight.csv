@@ -1,0 +1,2 @@
+regime,seed,exact_placement,exact_objective,exact_screen_rank,exact_screen_relative_gap,top2_hit,top2_gap,top3_hit,top3_gap,adaptive_size,adaptive_hit,adaptive_gap,actual_placement,actual_matches_adaptive,actual_shortlist_size,actual_capacity_violation,actual_equality_violation
+tight,2530,8;12;3,15.84407750994995,3,0.03796650563743611,0,0.006003400581859287,1,0.0,2,0,0.006003400581859287,12;8;3,1,2,0.0,4.233874024328241e-15

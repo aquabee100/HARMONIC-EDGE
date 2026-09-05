@@ -1,0 +1,108 @@
+{
+  "purpose": "Ten computationally distinct literature-derived placement baselines for the HARMONIC-COOP main comparison.",
+  "counting_rule": "Count only distinct placement mechanisms. CEC and AUC-DTO remain archived but are not counted because the prior duplication audit found them effectively redundant with DATA-MSGA and M-DAG respectively.",
+  "baselines": [
+    {
+      "id": "met_braun2001",
+      "short_name": "MET",
+      "era": "classical",
+      "year": 2001,
+      "source": "T. D. Braun et al., A Comparison of Eleven Static Heuristics for Mapping a Class of Independent Tasks onto Heterogeneous Distributed Computing Systems, JPDC 61(6), 2001",
+      "doi": "10.1006/jpdc.2000.1714",
+      "retained_mechanism": "fixed-order assignment to the server with minimum expected task execution time",
+      "common_mapping": "whole-task execution cost uses total task compute divided by server speed; registered-feasible evaluation uses the common node-face routing response",
+      "not_reproduced": "the paper's ETC matrix generation and heterogeneous-machine benchmark suite"
+    },
+    {
+      "id": "mct_braun2001",
+      "short_name": "MCT",
+      "era": "classical",
+      "year": 2001,
+      "source": "T. D. Braun et al., JPDC 61(6), 2001",
+      "doi": "10.1006/jpdc.2000.1714",
+      "retained_mechanism": "fixed-order assignment to the server with minimum current expected completion time",
+      "common_mapping": "completion time includes current server availability, whole-task compute, and deterministic offload-transfer proxy",
+      "not_reproduced": "the source metatask ETC benchmark environment"
+    },
+    {
+      "id": "minmin_braun2001",
+      "short_name": "Min-Min",
+      "era": "classical",
+      "year": 2001,
+      "source": "T. D. Braun et al., JPDC 61(6), 2001",
+      "doi": "10.1006/jpdc.2000.1714",
+      "retained_mechanism": "for every unmapped task find its minimum completion-time server, then commit the task with the smallest such minimum",
+      "common_mapping": "whole-task completion proxy uses common path/queue/compute state; registered routing is applied only after placement",
+      "not_reproduced": "the source ETC benchmark environment"
+    },
+    {
+      "id": "maxmin_braun2001",
+      "short_name": "Max-Min",
+      "era": "classical",
+      "year": 2001,
+      "source": "T. D. Braun et al., JPDC 61(6), 2001",
+      "doi": "10.1006/jpdc.2000.1714",
+      "retained_mechanism": "for every unmapped task find its minimum completion-time server, then commit the task with the largest such minimum",
+      "common_mapping": "whole-task completion proxy uses common path/queue/compute state; registered routing is applied only after placement",
+      "not_reproduced": "the source ETC benchmark environment"
+    },
+    {
+      "id": "comg_chen2016",
+      "short_name": "COMG",
+      "era": "established",
+      "year": 2016,
+      "doi": "10.1109/TNET.2015.2487344",
+      "retained_mechanism": "iterative congestion-sensitive best-response server selection"
+    },
+    {
+      "id": "data_msga_sahni2019",
+      "short_name": "DATA-MSGA",
+      "era": "established",
+      "year": 2019,
+      "doi": "10.1109/JIOT.2018.2886757",
+      "retained_mechanism": "data-aware initial placement followed by two deterministic coordinate-improvement passes"
+    },
+    {
+      "id": "mdag_sahni2021",
+      "short_name": "M-DAG",
+      "era": "modern",
+      "year": 2021,
+      "doi": "10.1109/JIOT.2020.3030926",
+      "retained_mechanism": "dependency-priority ordering with earliest-finish whole-task placement"
+    },
+    {
+      "id": "mhmt_pco_sahni2021",
+      "short_name": "MH-MT-PCO",
+      "era": "modern",
+      "year": 2021,
+      "doi": "10.1109/TPDS.2020.3042224",
+      "retained_mechanism": "marginal communication/compute placement plus two deterministic coordinate-improvement passes"
+    },
+    {
+      "id": "tors_li2025",
+      "short_name": "TORS",
+      "era": "current",
+      "year": 2025,
+      "doi": "10.1109/TMC.2024.3462731",
+      "retained_mechanism": "directional endpoint choice using path quality and server state"
+    },
+    {
+      "id": "spbp_zhao2025",
+      "short_name": "SP-BP",
+      "era": "current",
+      "year": 2025,
+      "doi": "10.1109/ICASSP49660.2025.10888598",
+      "retained_mechanism": "queue-aware biased-backpressure-inspired endpoint/path selection"
+    }
+  ],
+  "not_counted_main": [
+    {
+      "id": "cec_zhang2022",
+      "reason": "prior audit found exact identity with DATA-MSGA in all audited native/unaugmented registered cells"
+    },
+    {
+      "id": "auction_dto_liu2023",
+      "reason": "prior audit found 95-97% placement/output coincidence with M-DAG"
+    }
+  ]
+}

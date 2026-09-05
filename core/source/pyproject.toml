@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harmonic-edge"
+version = "6.5.0"
+description = "Topology-aware edge offloading with harmonic routing and certified placement search"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "HARMONIC-EDGE" }]
+keywords = [
+    "topological signal processing",
+    "hodge decomposition",
+    "cell complex",
+    "betti number",
+    "edge offloading",
+    "harmonic routing",
+    "certified search",
+    "industrial iot",
+    "edge computing",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+full = ["cvxpy>=1.4", "networkx>=3.0", "matplotlib>=3.7"]
+test = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["harmonic_coop*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

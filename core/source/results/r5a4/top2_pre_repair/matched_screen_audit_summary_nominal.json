@@ -1,0 +1,12 @@
+{
+  "nominal": {
+    "n": 10,
+    "topology_hit_rate": 1.0,
+    "graph_hit_rate": 0.4,
+    "topology_mean_gap": 0.0,
+    "graph_mean_gap": 0.06415129029877746,
+    "topology_worst_gap": 0.0,
+    "graph_worst_gap": 0.32941928233781403,
+    "action_change_rate": 0.6
+  }
+}

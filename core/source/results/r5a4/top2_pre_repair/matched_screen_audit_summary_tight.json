@@ -1,0 +1,12 @@
+{
+  "tight": {
+    "n": 10,
+    "topology_hit_rate": 0.9,
+    "graph_hit_rate": 0.6,
+    "topology_mean_gap": 0.0036099934679696363,
+    "graph_mean_gap": 0.04508104112656382,
+    "topology_worst_gap": 0.03609993467969636,
+    "graph_worst_gap": 0.22100808893008383,
+    "action_change_rate": 0.3
+  }
+}

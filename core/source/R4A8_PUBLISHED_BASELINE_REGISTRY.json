@@ -1,0 +1,94 @@
+{
+  "stage": "R4-A8",
+  "policy": "Eight deterministic whole-task mechanism adaptations in one frozen simulator; none is claimed as a bit-for-bit reproduction of the original paper.",
+  "baselines": [
+    {
+      "id": "comg_chen2016",
+      "short_name": "COMG",
+      "title": "Efficient Multi-User Computation Offloading for Mobile-Edge Cloud Computing",
+      "authors": "X. Chen, L. Jiao, W. Li, and X. Fu",
+      "venue": "IEEE/ACM Transactions on Networking, 2016",
+      "doi": "10.1109/TNET.2015.2487344",
+      "retained_mechanism": "iterative best-response offloading game with congestion-sensitive execution cost",
+      "common_environment_mapping": "all jobs are offloaded; strategy is server selection; multi-hop transfer uses common residual-capacity shortest paths",
+      "not_reproduced": "wireless interference game, local-execution option, and original distributed signaling"
+    },
+    {
+      "id": "data_msga_sahni2019",
+      "short_name": "DATA-MSGA",
+      "title": "Data-Aware Task Allocation for Achieving Low Latency in Collaborative Edge Computing",
+      "authors": "Y. Sahni, J. Cao, and L. Yang",
+      "venue": "IEEE Internet of Things Journal, 2019",
+      "doi": "10.1109/JIOT.2018.2886757",
+      "retained_mechanism": "data-aware initial schedule followed by greedy placement/flow adjustment",
+      "common_environment_mapping": "whole tasks, common persistent queues, and graph-only convex flow scheduling",
+      "not_reproduced": "original DAG input-data placement model and exact MSGA stage implementation"
+    },
+    {
+      "id": "mdag_sahni2021",
+      "short_name": "M-DAG",
+      "title": "Multihop Offloading of Multiple DAG Tasks in Collaborative Edge Computing",
+      "authors": "Y. Sahni, J. Cao, L. Yang, and Y. Ji",
+      "venue": "IEEE Internet of Things Journal, 2021",
+      "doi": "10.1109/JIOT.2020.3030926",
+      "retained_mechanism": "priority-ordered earliest-finish multihop offloading of dependent jobs",
+      "common_environment_mapping": "workflow identifiers define job groups; each simulator task is an indivisible DAG unit",
+      "not_reproduced": "the paper's full task-level DAG and network-flow scheduling formulation"
+    },
+    {
+      "id": "mhmt_pco_sahni2021",
+      "short_name": "MH-MT-PCO",
+      "title": "Multi-Hop Multi-Task Partial Computation Offloading in Collaborative Edge Computing",
+      "authors": "Y. Sahni, J. Cao, L. Yang, and Y. Ji",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems, 2021",
+      "doi": "10.1109/TPDS.2020.3042224",
+      "retained_mechanism": "joint marginal communication/compute placement with multicommodity flow adjustment",
+      "common_environment_mapping": "whole-task endpoint of the partial-offloading model with graph-only convex routing",
+      "not_reproduced": "continuous task partition variables and the original alternating partial-offloading optimizer"
+    },
+    {
+      "id": "auction_dto_liu2023",
+      "short_name": "AUC-DTO",
+      "title": "Auction-Based Dependent Task Offloading for IoT Users in Edge Clouds",
+      "authors": "J. Liu, Y. Zhang, J. Ren, and Y. Zhang",
+      "venue": "IEEE Internet of Things Journal, 2023",
+      "doi": "10.1109/JIOT.2022.3221431",
+      "retained_mechanism": "urgency-ordered task auction using server completion and scarcity bids",
+      "common_environment_mapping": "servers bid in the common whole-task queue-capacity environment",
+      "not_reproduced": "payments, utility proof, strategic user model, and original dependent-task auction rounds"
+    },
+    {
+      "id": "tors_li2025",
+      "short_name": "TORS",
+      "title": "Multi-Hop Task Offloading and Relay Selection for IoT Devices in Mobile Edge Computing",
+      "authors": "T. Li, Y. Liu, T. Ouyang, H. Zhang, K. Yang, and X. Zhang",
+      "venue": "IEEE Transactions on Mobile Computing, 2025",
+      "doi": "10.1109/TMC.2024.3462731",
+      "retained_mechanism": "directional self-decision over server state and capacity-weighted relay paths",
+      "common_environment_mapping": "deterministic joint endpoint/relay-path selection using observable common state",
+      "not_reproduced": "hierarchical wireless protocol, game analysis, and original distributed message exchange"
+    },
+    {
+      "id": "cec_zhang2022",
+      "short_name": "CEC",
+      "title": "Optimal Congestion-Aware Routing and Offloading in Collaborative Edge Computing",
+      "authors": "J. Zhang, Y. Liu, and E. Yeh",
+      "venue": "IEEE WiOpt, 2022",
+      "doi": "10.23919/WiOpt56218.2022.9930581",
+      "retained_mechanism": "congestion-aware joint endpoint selection and convex multicommodity routing",
+      "common_environment_mapping": "whole-task, negligible-result-flow graph relaxation in the common simulator",
+      "not_reproduced": "partial offloading, result-flow terms, and original distributed decomposition"
+    },
+    {
+      "id": "spbp_zhao2025",
+      "short_name": "SP-BP",
+      "title": "Joint Task Offloading and Routing in Wireless Multi-hop Networks Using Biased Backpressure Algorithm",
+      "authors": "Z. Zhao, J. Perazzone, G. Verma, K. Chan, A. Swami, and S. Segarra",
+      "venue": "IEEE ICASSP, 2025",
+      "doi": "10.1109/ICASSP49660.2025.10888598",
+      "retained_mechanism": "extended-graph server/route choice using queue state and inverse-rate shortest-path bias",
+      "common_environment_mapping": "one-step deterministic whole-task SP-BP adaptation",
+      "not_reproduced": "time-slotted wireless interference scheduling and dynamic per-hop job redirection"
+    }
+  ]
+}

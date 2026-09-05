@@ -1,0 +1,104 @@
+{
+  "audit": "HARMONIC-COOP R6-A9 numerical certification audit",
+  "seed": 20260802,
+  "magnitude_sums": {
+    "cases": 200000,
+    "magsum_underestimates": 0,
+    "sum_up_underestimates": 0
+  },
+  "norms": {
+    "cases": 20000,
+    "underestimates": 0
+  },
+  "cancellation": {
+    "cancel_r": {
+      "cases": 2000,
+      "overshoots": 0,
+      "worst_margin": -2.4935609133081016e-13
+    },
+    "cancel_total": {
+      "cases": 2000,
+      "overshoots": 0,
+      "worst_margin": -5.21540641784668e-07
+    },
+    "extreme_scale": {
+      "cases": 2000,
+      "overshoots": 0,
+      "worst_margin": -0.0009765625
+    }
+  },
+  "capacity_certificate": {
+    "feasible": 158,
+    "false_prunes": 0,
+    "infeasible_status2": 92,
+    "certified": 92,
+    "indeterminate_truth_status": 0
+  },
+  "assignment_tightness": {
+    "cases": 400,
+    "solved": 398,
+    "max_primal_dual_gap": 1.1937117960769683e-12,
+    "mean_primal_dual_gap": 2.5766546908395944e-13,
+    "max_proved_rounding_correction": 4.982452855411345e-13,
+    "mean_proved_rounding_correction": 9.738780432028036e-14,
+    "legacy_flat_margin_reference": 1e-09,
+    "note": "proved correction versus the legacy flat 1e-9(1+|L|) margin; any tightness claim in the paper must cite these fields"
+  },
+  "subnormal_signed_operations": {
+    "signed_dot_cases": 30000,
+    "signed_dot_bound_failures": 0,
+    "boxed_lp_cases": 7500,
+    "boxed_lp_unsafe": 0,
+    "mixed_scale_cases": 15000,
+    "mixed_scale_unsafe": 0
+  },
+  "residual_correction": {
+    "cases": 6000,
+    "violations": 0,
+    "acceptance_delta": 2e-07,
+    "max_allowance": 1.8577801851885076e-06,
+    "mean_allowance": 1.6062178253113595e-07
+  },
+  "l1_boundary_multipliers": {
+    "cases": 600,
+    "certified": 600,
+    "collapsed_to_zero": 0,
+    "unsafe": 0,
+    "unsolved": 0,
+    "max_certified_minus_primal": -7.080433461759128e-12
+  },
+  "sigma_min": {
+    "cases": [
+      {
+        "m": 49,
+        "beta": 6,
+        "computed": 0.9999999999999999,
+        "certified_lower_bound": 0.9999999999999877,
+        "valid": true
+      },
+      {
+        "m": 104,
+        "beta": 8,
+        "computed": 0.9999999999999998,
+        "certified_lower_bound": 0.9999999999999681,
+        "valid": true
+      },
+      {
+        "m": 180,
+        "beta": 15,
+        "computed": 0.9999999999999996,
+        "certified_lower_bound": 0.9999999999998979,
+        "valid": true
+      },
+      {
+        "m": 264,
+        "beta": 20,
+        "computed": 0.9999999999999997,
+        "certified_lower_bound": 0.999999999999802,
+        "valid": true
+      }
+    ],
+    "all_valid": true
+  },
+  "passed": true
+}

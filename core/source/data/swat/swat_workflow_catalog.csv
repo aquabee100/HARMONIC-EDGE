@@ -1,0 +1,21 @@
+workflow_id,kind,stages,priority,deadline_ms,sensors,actuators,available_sensors,available_actuators,missing_tags,basis
+p1_level,intra,P1,CRITICAL,10,LIT101,MV101;P101,LIT101,MV101;P101,,Raw-water tank level coordinated with inlet valve and primary transfer pump.
+p1_flow,intra,P1,HIGH,33,FIT101,P101;P102,FIT101,P101;P102,,Raw-water flow coordinated with transfer pumps.
+p1_backup,intra,P1,LOW,100,LIT101,P102,LIT101,P102,,Backup transfer-pump synchronization.
+p2_dosing,intra,P2,CRITICAL,10,AIT201;AIT202;AIT203,P201;P203;P205,AIT201;AIT202;AIT203,P201;P203;P205,,"Conductivity, pH, and ORP analyzers coordinated with representative dosing pumps."
+p2_feed,intra,P2,CRITICAL,10,FIT201,MV201,FIT201,MV201,,UF-feed flow coordinated with the P2 outlet valve.
+p3_uf_level,intra,P3,CRITICAL,10,LIT301,P301;P302,LIT301,P301;P302,,UF feed-water tank level coordinated with UF feed pumps.
+p3_uf_flow,intra,P3,HIGH,33,FIT301,P301;P302,FIT301,P301;P302,,UF feed flow coordinated with UF feed pumps.
+p3_pressure,intra,P3,SAFETY,5,DPIT301,P301;P302,DPIT301,P301;P302,,Differential-pressure interlock coordinated with UF feed pumps.
+p3_backwash,intra,P3,HIGH,33,DPIT301;FIT301,MV301;MV302;MV303;MV304,DPIT301;FIT301,MV301;MV302;MV303;MV304,,UF pressure/flow coordinated with the four backwash valves.
+p4_dechlor,intra,P4,CRITICAL,10,AIT402,P403;P404,AIT402,P403;P404,,ORP analyzer coordinated with sodium-bisulfite dosing pumps.
+p4_uv,intra,P4,SAFETY,5,FIT401,UV401,FIT401,UV401,,RO-feed flow coordinated with UV dechlorination; this relation is explicitly exposed by the documented FIT401 attack intent.
+p5_ro_feed,intra,P5,CRITICAL,10,AIT503,MV501,AIT503,MV501,,RO-feed conductivity coordinated with the RO feed valve.
+p5_ro_press,intra,P5,SAFETY,5,PIT501;PIT503,P501;P502,PIT501;PIT503,P501;P502,,RO high-pressure and concentrate pressure coordinated with high-pressure pumps.
+p5_ro_flow,intra,P5,HIGH,33,FIT501;FIT502;FIT503;FIT504,MV502;MV503;MV504,FIT501;FIT502;FIT503;FIT504,MV502;MV503;MV504,,"RO feed, permeate, concentrate, and recirculation flow coordinated with RO valves."
+p6_permeate,intra,P6,CRITICAL,10,FIT601,P601,FIT601,P601,,RO permeate/UF-backwash flow coordinated with the permeate transfer pump.
+p6_backwash,intra,P6,HIGH,33,FIT601,P602;P603,FIT601,P602;P603,,UF-backwash flow coordinated with the backwash and CIP pumps.
+x_p1p3,cross,P1;P3,HIGH,33,FIT101;LIT101;FIT301;LIT301,MV201;P301,FIT101;LIT101;FIT301;LIT301,MV201;P301,,Raw-intake to UF-feed coordination along the documented material-flow path.
+x_p3p4,cross,P3;P4,HIGH,33,FIT301;DPIT301;FIT401;LIT401,P401;UV401,FIT301;DPIT301;FIT401;LIT401,P401;UV401,,UF-output/backpressure to dechlorination-feed coordination.
+x_p4p5,cross,P4;P5,CRITICAL,10,FIT401;AIT402;PIT501;FIT501,P501;MV501,FIT401;AIT402;PIT501;FIT501,P501;MV501,,Dechlorination-feed to RO-feed coordination.
+x_p5p6,cross,P5;P6,HIGH,33,FIT503;FIT504;PIT502;FIT601,P601,FIT503;FIT504;PIT502;FIT601,P601,,RO recovery/permeate to transfer/backwash coordination.

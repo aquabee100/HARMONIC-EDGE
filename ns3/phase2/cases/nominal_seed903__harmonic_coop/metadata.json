@@ -1,0 +1,31 @@
+{
+  "case_id": "nominal_seed903__harmonic_coop",
+  "regime": "nominal",
+  "seed": 903,
+  "decision_time_model_s": 0.2743260613671117,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    8,
+    0,
+    3
+  ],
+  "beta_1": 3,
+  "model_objective": 9.5686005141732,
+  "model_realised_objective": 9.5686005141732,
+  "capacity_violation": 0.0,
+  "equality_violation": 2.9295119267015696e-15,
+  "certified_optimal": true,
+  "certified_relative_gap": 0.0,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Independent ns-3 point-to-point service-edge replay of the selected aggregate physical-edge loads. This phase validates shared packet serialization/queue service, not IP path selection, TSN gating, wireless propagation, loss, retransmission, or protocol semantics.",
+  "phase": 2,
+  "method": "harmonic_coop",
+  "method_label": "HARMONIC-COOP",
+  "scenario_id": "nominal_seed903",
+  "decision_time_s": 0.17735372300376184,
+  "coordinate_passes": null,
+  "phase1_anchor": true,
+  "phase1_placement_parity": true
+}

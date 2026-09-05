@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "case_id": "nominal_seed908__data_msga_sahni2019",
+  "scenario_id": "nominal_seed908",
+  "regime": "nominal",
+  "seed": 908,
+  "method": "data_msga_sahni2019",
+  "method_label": "DATA-MSGA",
+  "coordinate_passes": 2,
+  "decision_time_model_s": 0.2594033803091907,
+  "decision_time_s": 0.014600321999751031,
+  "bytes_per_volume": 1000000.0,
+  "placement": [
+    8,
+    0,
+    3
+  ],
+  "beta_1": 3,
+  "model_objective": 20.33877517174121,
+  "model_realised_objective": 20.33877517174121,
+  "capacity_violation": 0.0,
+  "equality_violation": 4.185749715041761e-15,
+  "max_workflow_violation": 4.185749715041761e-15,
+  "registered_feasible": true,
+  "n_nodes": 16,
+  "n_edges": 24,
+  "n_tasks": 3,
+  "scope": "Predeclared Phase-2 comparison. Placement is selected by the frozen method adaptation; the selected placement is then routed through the common registered node-face harmonic response before ns-3 packet-service replay."
+}

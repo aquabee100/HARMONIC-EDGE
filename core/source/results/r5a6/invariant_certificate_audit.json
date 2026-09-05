@@ -1,0 +1,24 @@
+{
+  "n_placements": 1944,
+  "n_invariant_blocked": 0,
+  "false_positive_feasible": 0,
+  "certificate_precision": 1.0,
+  "by_regime": {
+    "nominal": {
+      "placements": 648,
+      "blocked": 0,
+      "false_positive_feasible": 0
+    },
+    "tight": {
+      "placements": 648,
+      "blocked": 0,
+      "false_positive_feasible": 0
+    },
+    "very_tight_loaded": {
+      "placements": 648,
+      "blocked": 0,
+      "false_positive_feasible": 0
+    }
+  },
+  "gate_no_false_positive": true
+}

@@ -1,0 +1,157 @@
+{
+  "all_gates_pass": true,
+  "elapsed_surrogate_s": 20.926489040999513,
+  "environment": {
+    "cpu_count": 5,
+    "numpy": "2.3.5",
+    "platform": "Linux-6.12.13-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "gates": {
+    "P1_all_feasible_and_residuals": true,
+    "P2_pairwise_never_worse": true,
+    "P3_pairwise_median_gap_le_1e-5": true,
+    "P4_pairwise_worst_and_hit_rate": true,
+    "P5_engine_matches_cached": true,
+    "S1_reference_agreement": true,
+    "S2_no_material_miss_reduction": true,
+    "S3_score_gap_small": true,
+    "S4_p95_gain_below_10ms": true,
+    "S5_surrogate_residuals": true
+  },
+  "placement": {
+    "coordinate_global_hit_rate": 0.51,
+    "coordinate_instances_with_miss_gap": 6,
+    "coordinate_mean_relative_gap": 0.05353385050588935,
+    "coordinate_median_relative_gap": 0.0,
+    "coordinate_worst_relative_gap": 0.5576541749730217,
+    "n_instances": 100,
+    "pairwise_global_hit_rate": 1.0,
+    "pairwise_instances_with_miss_gap": 0,
+    "pairwise_mean_relative_gap": 0.0,
+    "pairwise_median_relative_gap": 0.0,
+    "pairwise_worst_relative_gap": 0.0
+  },
+  "protocol": {
+    "placement_regimes": [
+      "nominal",
+      "tight_loaded"
+    ],
+    "placement_specs": [
+      {
+        "K": 2,
+        "beta_1": 1,
+        "cols": 3,
+        "name": "S9",
+        "rows": 3,
+        "seeds": [
+          700,
+          701,
+          702,
+          703,
+          704,
+          705,
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719,
+          720,
+          721,
+          722,
+          723,
+          724,
+          725,
+          726,
+          727,
+          728,
+          729
+        ]
+      },
+      {
+        "K": 3,
+        "beta_1": 2,
+        "cols": 4,
+        "name": "S12",
+        "rows": 3,
+        "seeds": [
+          700,
+          701,
+          702,
+          703,
+          704,
+          705,
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719
+        ]
+      }
+    ],
+    "surrogate_regimes": [
+      "nominal",
+      "tight"
+    ],
+    "surrogate_spec": {
+      "K": 2,
+      "beta_1": 1,
+      "cols": 3,
+      "name": "S9",
+      "rows": 3,
+      "seeds": [
+        800,
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819
+      ]
+    }
+  },
+  "surrogate": {
+    "aggregate_miss_reduction": 0,
+    "instances_with_miss_reduction": 0,
+    "max_capacity_violation": 0.0,
+    "max_equality_violation": 4.404355978557718e-15,
+    "max_p95_latency_reduction_ms": 3.912675559569312,
+    "max_reference_disagreement": 1.078351281244804e-09,
+    "max_relative_score_gap": 0.003398034167999393,
+    "mean_p95_latency_reduction_ms": 0.6690862631989924,
+    "mean_relative_score_gap": 0.00022948200938014405,
+    "n_instances": 40,
+    "p95_relative_score_gap": 0.0009494532704569802
+  }
+}

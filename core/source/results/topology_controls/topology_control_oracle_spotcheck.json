@@ -1,0 +1,11 @@
+{
+  "scale": "N30",
+  "seed": 0,
+  "conditions": [
+    {"beta_1": 0, "harmonic_routing_objective": 36.08040508528169, "full_oracle_routing_objective": 36.08040508528169, "relative_gap": 0.0, "deadline_miss_match": true},
+    {"beta_1": 5, "harmonic_routing_objective": 36.040537772675535, "full_oracle_routing_objective": 36.04053832984502, "relative_gap": 1.545952173523668e-08, "deadline_miss_match": true},
+    {"beta_1": 10, "harmonic_routing_objective": 35.44455866894208, "full_oracle_routing_objective": 35.4445583420506, "relative_gap": 9.222614028378411e-09, "deadline_miss_match": true},
+    {"beta_1": 15, "harmonic_routing_objective": 34.85010106617116, "full_oracle_routing_objective": 34.85010224069223, "relative_gap": 3.370208382630344e-08, "deadline_miss_match": true}
+  ],
+  "max_relative_gap": 3.370208382630344e-08
+}

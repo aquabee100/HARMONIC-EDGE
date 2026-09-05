@@ -1,0 +1,316 @@
+HARMONIC-EDGE
+REPEATED WIRELESS RELIABILITY CAMPAIGN V1
+=========================================
+
+STATUS=FROZEN_BEFORE_ANY_RELIABILITY_RESERVATION_OR_TX
+
+CAMPAIGN_VERSION=v1
+
+PARENT_MASTER_CHECKPOINT_SHA256=ff9dcf26507444086f077066ed6b28f086e1230c0278f13d3475f09e84e96abd
+
+STAGE6_POSITIVE_EVIDENCE_SHA256=6f268ef2dac65dc92a515c1abe7a632c62403e65b2411b0b07621b1d7b30579c
+STAGE6_NEGATIVE_CONTROL_EVIDENCE_SHA256=4eec00de02aaeda09bcc723d7983fb50e5d2b2bbf6dd40782c0dfcc9546e2ea8
+STAGE6_EXPERIMENT_CLOSURE_SHA256=676a9492371658e659b104f8d43f7cf51b48b8fb77a901c8651a0a4c588215b4
+
+STAGE6_ELF_SHA256=136bc5bcbb03541703b52288adb9e2942b0308dfb584c619c1571a3e2b022bc3
+STAGE6_BUILD_IDENTITY_SHA256=db9a7b4d7d85cede1b470beb89df25e50fd685fe8f4e46a9e7e1f20c4b5182d3
+
+SESSION_PLAN_CSV_SHA256=3c1f5c9ba8907238d84025026870629b25022e8237f7f5b85f30f92551b80e4f
+
+============================================================
+SCIENTIFIC OBJECTIVE
+============================================================
+
+OBJECTIVE:
+Estimate repeated application-level wireless delivery behavior
+of the frozen HARMONIC-EDGE physical route 17->4->8 under the
+already validated custom IEEE 802.15.4 forwarding protocol.
+
+THIS_PHASE_IS_RELIABILITY_MEASUREMENT=true
+THIS_PHASE_IS_NOT_NEW_ROUTE_SELECTION=true
+THIS_PHASE_IS_NOT_NEW_PLACEMENT_SEARCH=true
+THIS_PHASE_IS_NOT_A_NEGATIVE_CONTROL=true
+
+ALGORITHM_CHANGED=false
+ROUTE_CHANGED=false
+FIRMWARE_CHANGED=false
+WIRE_PROTOCOL_CHANGED=false
+
+============================================================
+FROZEN PHYSICAL / PROTOCOL CONFIGURATION
+============================================================
+
+PHYSICAL_ROUTE=17->4->8
+
+SOURCE_NODE=17
+RELAY_NODE=4
+DESTINATION_NODE=8
+
+APPLICATION_NODE_IDS:
+source=17
+relay=4
+destination=8
+
+IEEE802154_CHANNEL=26
+TX_POWER_DBM=-17
+
+MAC_SEMANTICS=broadcast
+APPLICATION_RETRY=false
+MAC_ACK_CLAIM=false
+SIXLOWPAN_IP=false
+
+WIRE_FRAME_BYTES=116
+USEFUL_LEN=88
+
+GLOBAL_PACKET_ROW=509
+GLOBAL_COMPONENT_ROW=30
+
+TASK_ID=5
+COMPONENT_ID=1
+SEQUENCE=0
+PACKET_COUNT=9
+
+HOP_COUNT=2
+NEXT_HOP_0=4
+NEXT_HOP_1=8
+
+PAYLOAD_PATTERN=byte_index_0_to_87
+
+NOTE:
+The session identifier changes per trial for unique evidence
+association. Therefore session bytes and wire CRC vary across
+trials, while the route, task, component, sequence, packet count,
+payload, channel, power, firmware, and retry policy remain frozen.
+
+============================================================
+REPLICATION PLAN
+============================================================
+
+BLOCK_COUNT=3
+TRIALS_PER_BLOCK=50
+TOTAL_PLANNED_TRIALS=150
+
+FRESH_EXPERIMENT_PER_BLOCK=true
+SAME_PHYSICAL_NODES_EACH_BLOCK=true
+REFLASH_EXACT_ELF_EACH_BLOCK=true
+RECONFIGURE_AND_SELFTEST_EACH_BLOCK=true
+
+BLOCK_1_SESSION_RANGE=1800-1849
+BLOCK_2_SESSION_RANGE=1850-1899
+BLOCK_3_SESSION_RANGE=1900-1949
+
+INTER_TRIAL_GAP_MS=2000
+
+NO_ADAPTIVE_SUCCESS_STOPPING=true
+NO_ADAPTIVE_FAILURE_STOPPING=true
+NO_WIRELESS_OUTCOME_BASED_BLOCK_TERMINATION=true
+
+============================================================
+PER-BLOCK PRECONDITIONS
+============================================================
+
+PRECONDITION_1=exact_nodes_17_4_8_reserved
+PRECONDITION_2=exact_archived_stage6_elf_hash_verified
+PRECONDITION_3=exact_elf_flashed_to_all_three_m3s
+PRECONDITION_4=node_ids_17_4_8_verified
+PRECONDITION_5=channel_26_verified
+PRECONDITION_6=power_minus17_verified
+PRECONDITION_7=protocol_selftest_pass
+PRECONDITION_8=rx_gate_selftest_pass
+PRECONDITION_9=relay_core_selftest_pass
+PRECONDITION_10=multihop_row509_selftest_pass
+PRECONDITION_11=relay_logger_running_before_first_trial
+PRECONDITION_12=destination_logger_running_before_first_trial
+
+ALL_PRE_TX_SELFTESTS_MUST_HAVE_RADIO_TX_FALSE=true
+
+============================================================
+PER-TRIAL PROCEDURE
+============================================================
+
+PER_TRIAL_SOURCE_COMMAND:
+inject_multihop_17_4_8 SESSION_ID
+
+SOURCE_SERIAL_WRITE_COUNT=1
+APPLICATION_RETRY=false
+
+ONE_SESSION_ID_PER_TRIAL=true
+SESSION_REUSE_FORBIDDEN=true
+
+A_VALID_WIRELESS_MISS_IS_DATA=true
+WIRELESS_MISS_DOES_NOT_TRIGGER_RETRY=true
+WIRELESS_MISS_DOES_NOT_STOP_BLOCK=true
+
+============================================================
+TRIAL ACCOUNTING
+============================================================
+
+N_PLANNED=all_rows_in_session_plan
+
+N_SOURCE_WRITE_COMPLETED:
+host_serial_write_return_equals_command_length
+
+N_SOURCE_CONFIRMED:
+source_json_ok_true_and_frames_emitted_1
+
+N_RELAY_TX:
+matching_session_relay_tx_ok_true_at_node4
+
+N_TERMINAL_DELIVERY:
+matching_session_terminal_deliver_at_node8_hop_index_1
+
+N_DESTINATION_HOP0_OVERHEAR:
+matching_session_node8_not_designated_drop_hop_index_0
+
+INSTRUMENTATION_INDETERMINATE:
+source serial write completed but source emission cannot be
+safely classified from the frozen evidence.
+
+IMPORTANT:
+Instrumentation-indeterminate trials are not silently replaced
+or relabeled as wireless failures.
+
+If instrumentation integrity fails after a source write, the
+session is consumed permanently and the block halts for diagnosis.
+
+============================================================
+PRIMARY RELIABILITY METRICS
+============================================================
+
+METRIC_1_FIRST_HOP_PLUS_RELAY_SUBMISSION:
+N_RELAY_TX / N_SOURCE_CONFIRMED
+
+INTERPRETATION_1:
+Fraction of source-confirmed transmissions that were accepted by
+node4 and produced the designated hop-1 relay submission.
+
+METRIC_2_CONDITIONAL_SECOND_HOP_DELIVERY:
+N_TERMINAL_DELIVERY / N_RELAY_TX
+
+INTERPRETATION_2:
+Fraction of relay submissions that produced valid terminal
+application delivery at node8.
+
+METRIC_3_END_TO_END_APPLICATION_PATH_DELIVERY:
+N_TERMINAL_DELIVERY / N_SOURCE_CONFIRMED
+
+INTERPRETATION_3:
+Application-level delivery ratio for frozen route 17->4->8,
+conditional on confirmed source emission.
+
+PRIMARY_METRIC=METRIC_3_END_TO_END_APPLICATION_PATH_DELIVERY
+
+============================================================
+ROUTE-ENFORCEMENT AUDIT
+============================================================
+
+EXPECTED_NODE8_HOP0_BEHAVIOR_WHEN_OVERHEARD:
+drop_not_designated_expected_next_4_local_8
+
+ROUTE_VIOLATION_EXAMPLES:
+terminal_delivery_at_hop_index_0
+relay_tx_by_wrong_application_node
+terminal_delivery_with_wrong_route_identity
+hop_index_progression_not_0_to_1
+
+ROUTE_VIOLATION_COUNT_MUST_BE_REPORTED=true
+
+NODE8_HOP0_OVERHEAR_IS_NOT_REQUIRED_FOR_TRIAL_SUCCESS=true
+
+NOTE:
+Failure to overhear the source frame at node8 is a radio observation,
+not a route-enforcement failure.
+
+============================================================
+STATISTICAL REPORTING
+============================================================
+
+REPORT_PER_BLOCK=true
+REPORT_POOLED_DESCRIPTIVE=true
+
+CONFIDENCE_INTERVAL=95_percent_Wilson
+
+REPORT_FOR_EACH_PRIMARY_RATIO:
+numerator
+denominator
+point_estimate
+Wilson_95CI
+
+REPORT_BLOCK_1_SEPARATELY=true
+REPORT_BLOCK_2_SEPARATELY=true
+REPORT_BLOCK_3_SEPARATELY=true
+
+POOLED_150_TRIAL_RESULT_MUST_NOT_BE_DESCRIBED_AS_GUARANTEED_IID=true
+
+REPORT_TEMPORAL_BLOCK_VARIATION=true
+
+NO_PVALUE_REQUIRED_FOR_RELIABILITY_ESTIMATE=true
+
+============================================================
+TIMING CLAIM BOUNDARY
+============================================================
+
+CROSS_NODE_CLOCKS_SYNCHRONIZED=false
+
+NO_CROSS_NODE_ONE_WAY_LATENCY_CLAIM=true
+NO_END_TO_END_RTT_CLAIM=true
+
+SAME_NODE_PROCESSING_DELTAS_MAY_BE_REPORTED_SEPARATELY=true
+
+RELIABILITY_CAMPAIGN_PRIMARY_ENDPOINT_IS_DELIVERY_NOT_LATENCY=true
+
+============================================================
+FAIL-CLOSED RULES
+============================================================
+
+ABORT_BLOCK_FOR:
+experiment_infrastructure_failure
+serial_logger_failure
+unexpected_firmware_identity
+unexpected_node_configuration
+source_write_or_source_evidence_instrumentation_failure
+
+DO_NOT_ABORT_BLOCK_FOR:
+relay_wireless_miss
+destination_wireless_miss
+low_rssi
+low_lqi
+individual_delivery_failure
+
+NO_RESULT_DEPENDENT_RESCHEDULING=true
+NO_RESULT_DEPENDENT_NODE_RESELECTION=true
+NO_RESULT_DEPENDENT_ROUTE_RESELECTION=true
+
+============================================================
+CLAIM BOUNDARIES
+============================================================
+
+RELIABILITY_IS_APPLICATION_LEVEL=true
+MAC_UNICAST_CLAIM=false
+MAC_ACK_CLAIM=false
+SIXLOWPAN_IP_CLAIM=false
+
+NO_GENERAL_NETWORK_WIDE_RELIABILITY_CLAIM=true
+
+RESULT_APPLIES_TO:
+frozen_route_17_to_4_to_8
+physical_nodes_17_4_8
+channel_26
+power_minus17
+custom_HARMONIC_application_forwarding
+observed_campaign_conditions
+
+============================================================
+EXECUTION STATUS
+============================================================
+
+BLOCK_1_STARTED=false
+BLOCK_2_STARTED=false
+BLOCK_3_STARTED=false
+
+RELIABILITY_TX_EXECUTED=false
+FIT_RESERVATION_ACTIVE=false
+
+NEXT_ACTION=CHECK_FIT_AVAILABILITY_FOR_RELIABILITY_BLOCK_1
+
+RELIABILITY_CAMPAIGN_DESIGN=PASS

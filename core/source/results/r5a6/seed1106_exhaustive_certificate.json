@@ -1,0 +1,14 @@
+{
+  "placements": 1000,
+  "invariant_blocked": 1000,
+  "nonblocked_projected_feasible": 0,
+  "all_certified_infeasible": true,
+  "max_overload": 0.3466557176481224,
+  "critical_edge_index": 0,
+  "critical_edge": [
+    0,
+    21
+  ],
+  "critical_harmonic_row_norm": 1.5003369422151843e-16,
+  "elapsed_s": 0.04720028700103285
+}

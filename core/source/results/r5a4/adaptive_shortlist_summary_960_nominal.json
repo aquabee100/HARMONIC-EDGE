@@ -1,0 +1,10 @@
+{
+  "nominal": {
+    "n": 10,
+    "adaptive_hit_rate": 1.0,
+    "top2_hit_rate": 1.0,
+    "mean_adaptive_size": 2.0,
+    "max_exact_rank": 2,
+    "max_adaptive_gap": 0.0
+  }
+}
