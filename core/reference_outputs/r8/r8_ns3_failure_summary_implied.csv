@@ -1,0 +1,13 @@
+family,policy,events,feasible,affected,aff_delivered,aff_deadline,all_delivered,all_deadline,t_recover_med_ms
+GeNESIS-EPIC,none,8,8,9,9,6,24,16,
+GeNESIS-EPIC,redecide,8,8,9,9,4,24,13,205.13535600025534
+GeNESIS-EPIC,reroute,8,8,9,9,6,24,16,10.410520500045095
+GeNESIS-EPIC,static,8,8,9,0,0,15,10,
+GeNESIS-SWaT,none,8,8,8,8,2,24,10,
+GeNESIS-SWaT,redecide,8,8,8,8,2,24,10,277.00110249998033
+GeNESIS-SWaT,reroute,8,8,8,8,2,24,10,19.825939000384096
+GeNESIS-SWaT,static,8,8,8,0,0,16,8,
+S16,none,60,60,95,95,90,180,164,
+S16,redecide,60,60,95,95,66,180,132,361.41593200022726
+S16,reroute,60,60,95,95,88,180,159,6.627678499853573
+S16,static,60,60,95,0,0,85,74,

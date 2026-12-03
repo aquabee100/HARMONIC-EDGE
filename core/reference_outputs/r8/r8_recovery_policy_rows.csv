@@ -1,0 +1,1084 @@
+instance,seed,scenario,failed_node,K,relations,hard,degradable,merged,dropped,forbidden_relations,policy,plan_installed,recovered_by,tasks_deferred,tasks_served,tasks_unserved,unauthorised_relaxations,recovery_s
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.005613414999970701
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.005865083999651688
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005367103000025963
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.005651375000070402
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.004992475000108243
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005410395999660977
+Grid S16,8110,1 link,,3,6,3,3,2,0,2,unrestricted,1,re-route,0,3,0,2,0.005883426000309555
+Grid S16,8110,1 link,,3,6,3,3,2,0,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,1 link,,3,6,3,3,2,0,2,policy-aware,1,re-route,2,1,0,0,0.0027558900001167785
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.005724101999931008
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.004705135999756749
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005857391000063217
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.004607799000041268
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.005777940999905695
+Grid S16,8110,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.0045887240003139596
+Grid S16,8110,1 link,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.007091935000062222
+Grid S16,8110,1 link,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,1 link,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.004208225000184029
+Grid S16,8110,1 link,,3,6,3,3,2,0,0,unrestricted,1,re-route,0,3,0,0,0.006165399000110483
+Grid S16,8110,1 link,,3,6,3,3,2,0,0,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,1 link,,3,6,3,3,2,0,0,policy-aware,1,re-route,0,3,0,0,0.005023544000323454
+Grid S16,8110,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0069274019997465075
+Grid S16,8110,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004494617000091239
+Grid S16,8110,2 links,,3,6,3,3,2,1,2,unrestricted,1,re-route,0,3,0,2,0.00687108400006764
+Grid S16,8110,2 links,,3,6,3,3,2,1,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,2 links,,3,6,3,3,2,1,2,policy-aware,1,re-route,2,1,0,0,0.002326407000055042
+Grid S16,8110,2 links,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.004032017000099586
+Grid S16,8110,2 links,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.0036079350002182764
+Grid S16,8110,2 links,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.0033819139998740866
+Grid S16,8110,2 links,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.003909337000095547
+Grid S16,8110,2 links,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.003493370999876788
+Grid S16,8110,2 links,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.0032693019998077943
+Grid S16,8110,2 links,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.004752834000100847
+Grid S16,8110,2 links,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,2 links,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007050400000025547
+Grid S16,8110,2 links,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007744774000002508
+Grid S16,8110,2 links,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,2 links,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.005555000000185828
+Grid S16,8110,server node,0.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.12333232299988595
+Grid S16,8110,server node,0.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,server node,0.0,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0049354810003023886
+Grid S16,8110,server node,3.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.12897939100002986
+Grid S16,8110,server node,3.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,server node,3.0,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004189961000065523
+Grid S16,8110,server node,15.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.08822431399994457
+Grid S16,8110,server node,15.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.11563638200004789
+Grid S16,8110,server node,15.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.08382709800025623
+Grid S16,8110,transit switch,10.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.0045934519998809265
+Grid S16,8110,transit switch,10.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,transit switch,10.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0018612080002640141
+Grid S16,8110,transit switch,9.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.004409028999816655
+Grid S16,8110,transit switch,9.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,transit switch,9.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.001566203000038513
+Grid S16,8110,transit switch,4.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.004241870999976527
+Grid S16,8110,transit switch,4.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8110,transit switch,4.0,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.0036479469999903813
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009225882000009733
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.005689913999958662
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.02623014200025864
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004626292000011745
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005674249000094278
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.003345394000007218
+Grid S16,8111,1 link,,3,6,3,3,2,0,0,unrestricted,1,re-route,0,3,0,0,0.004774928999722761
+Grid S16,8111,1 link,,3,6,3,3,2,0,0,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,1 link,,3,6,3,3,2,0,0,policy-aware,1,re-route,0,3,0,0,0.004649355999845284
+Grid S16,8111,1 link,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.005437119999896822
+Grid S16,8111,1 link,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,1 link,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.0038198420002117928
+Grid S16,8111,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.005252263000329549
+Grid S16,8111,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.004560099000173068
+Grid S16,8111,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.004477378000046883
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005633536000004824
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.003581613000278594
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.00631085399982112
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004978979000043182
+Grid S16,8111,2 links,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.005324087999724725
+Grid S16,8111,2 links,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,2 links,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.003587149000395584
+Grid S16,8111,2 links,,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005418348999683076
+Grid S16,8111,2 links,,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,2 links,,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.003991906999999628
+Grid S16,8111,2 links,,3,6,3,3,2,1,3,unrestricted,1,re-route,0,3,0,3,0.00562615899980301
+Grid S16,8111,2 links,,3,6,3,3,2,1,3,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,2 links,,3,6,3,3,2,1,3,policy-aware,1,re-route,2,1,0,0,0.0016723329999877024
+Grid S16,8111,2 links,,3,6,3,3,0,2,2,unrestricted,0,-,0,0,3,0,0.4494742760002737
+Grid S16,8111,2 links,,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,2 links,,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.001676737000252615
+Grid S16,8111,2 links,,3,6,3,3,2,0,0,unrestricted,1,re-route,0,3,0,0,0.004970401000264246
+Grid S16,8111,2 links,,3,6,3,3,2,0,0,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,2 links,,3,6,3,3,2,0,0,policy-aware,1,re-route,0,3,0,0,0.004932112000005873
+Grid S16,8111,server node,0.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.11343757299982826
+Grid S16,8111,server node,0.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,server node,0.0,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0036751819998244173
+Grid S16,8111,server node,12.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.10497917300017434
+Grid S16,8111,server node,12.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.10353013899975849
+Grid S16,8111,server node,12.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.10586652800020602
+Grid S16,8111,server node,15.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.10397850599974845
+Grid S16,8111,server node,15.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.09630637200007186
+Grid S16,8111,server node,15.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1035671680001542
+Grid S16,8111,transit switch,10.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.0071019380002326216
+Grid S16,8111,transit switch,10.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,transit switch,10.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0030593929996030056
+Grid S16,8111,transit switch,9.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.012746384999900329
+Grid S16,8111,transit switch,9.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,transit switch,9.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0016915629998948134
+Grid S16,8111,transit switch,4.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.008363001999896369
+Grid S16,8111,transit switch,4.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8111,transit switch,4.0,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.013961502999791264
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.00896816399972522
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00423485500004972
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005709241999738879
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004604035000284057
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.00586209700031759
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004016994999801682
+Grid S16,8112,1 link,,3,6,3,3,2,0,0,unrestricted,1,re-route,0,3,0,0,0.006006372999763698
+Grid S16,8112,1 link,,3,6,3,3,2,0,0,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,1 link,,3,6,3,3,2,0,0,policy-aware,1,re-route,0,3,0,0,0.0068253909998929885
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.006880505999561137
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004898986000171135
+Grid S16,8112,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.0061179740000625316
+Grid S16,8112,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.005928912999934255
+Grid S16,8112,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005962173000170878
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.006553139000061492
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007011863000116136
+Grid S16,8112,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008261343999947712
+Grid S16,8112,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.005636912999761989
+Grid S16,8112,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.006322516000182077
+Grid S16,8112,2 links,,3,6,3,3,2,1,3,unrestricted,1,re-route,0,3,0,3,0.00585810600023251
+Grid S16,8112,2 links,,3,6,3,3,2,1,3,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,2 links,,3,6,3,3,2,1,3,policy-aware,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,2 links,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0052210889998605126
+Grid S16,8112,2 links,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,2 links,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0034929560001728532
+Grid S16,8112,2 links,,3,6,3,3,2,0,0,unrestricted,1,re-route,0,3,0,0,0.004747630000110803
+Grid S16,8112,2 links,,3,6,3,3,2,0,0,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,2 links,,3,6,3,3,2,0,0,policy-aware,1,re-route,0,3,0,0,0.006522634999782895
+Grid S16,8112,2 links,,3,6,3,3,2,1,1,unrestricted,1,re-route,0,3,0,1,0.006637302999934036
+Grid S16,8112,2 links,,3,6,3,3,2,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,2 links,,3,6,3,3,2,1,1,policy-aware,1,re-route,1,2,0,0,0.004339843999787263
+Grid S16,8112,2 links,,3,6,3,3,2,0,0,unrestricted,1,re-route,0,3,0,0,0.007077486000071076
+Grid S16,8112,2 links,,3,6,3,3,2,0,0,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,2 links,,3,6,3,3,2,0,0,policy-aware,1,re-route,0,3,0,0,0.005693255999631219
+Grid S16,8112,server node,3.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.12064778700005263
+Grid S16,8112,server node,3.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,server node,3.0,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00475909499982663
+Grid S16,8112,server node,12.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.12413824399982332
+Grid S16,8112,server node,12.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.12767777199997
+Grid S16,8112,server node,12.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.11923138900010599
+Grid S16,8112,server node,15.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.15844725300030404
+Grid S16,8112,server node,15.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.10741550800003097
+Grid S16,8112,server node,15.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.10548224000012851
+Grid S16,8112,transit switch,10.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.0049611869999353075
+Grid S16,8112,transit switch,10.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,transit switch,10.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.002247774999887042
+Grid S16,8112,transit switch,9.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.0046003219999875
+Grid S16,8112,transit switch,9.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,transit switch,9.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.002631437000218284
+Grid S16,8112,transit switch,4.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005807877999814082
+Grid S16,8112,transit switch,4.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8112,transit switch,4.0,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.003511624000111624
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.004703909999989264
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.004540161999557313
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.004507394000029308
+Grid S16,8113,1 link,,3,6,3,3,2,0,2,unrestricted,1,re-route,0,3,0,2,0.009192655000333616
+Grid S16,8113,1 link,,3,6,3,3,2,0,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,1 link,,3,6,3,3,2,0,2,policy-aware,1,re-route,2,1,0,0,0.0026487550003366778
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.023663583000143262
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.017511639000076684
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.006145968000055291
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.006323628000245662
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.006418556999960856
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0060850419999951555
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004764808999880188
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.004532161000042834
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.00465693000023748
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.004658519999793498
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.005238756999915495
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.004742515000089043
+Grid S16,8113,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.004759481999826676
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005664512000294053
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.005174688000352035
+Grid S16,8113,2 links,,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.006406426000012289
+Grid S16,8113,2 links,,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,2 links,,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0020976659998268588
+Grid S16,8113,2 links,,3,6,3,3,2,1,2,unrestricted,1,re-route,0,3,0,2,0.005905528999846865
+Grid S16,8113,2 links,,3,6,3,3,2,1,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,2 links,,3,6,3,3,2,1,2,policy-aware,1,re-route,2,1,0,0,0.001712597999812715
+Grid S16,8113,2 links,,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005576995000410534
+Grid S16,8113,2 links,,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,2 links,,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.004487258000153815
+Grid S16,8113,2 links,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.004996720000235655
+Grid S16,8113,2 links,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,2 links,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.005138593000083347
+Grid S16,8113,2 links,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005292455000017071
+Grid S16,8113,2 links,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,2 links,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004339162000178476
+Grid S16,8113,server node,3.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.14268397100022412
+Grid S16,8113,server node,3.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,server node,3.0,3,6,3,3,0,1,1,policy-aware,1,re-decision,1,2,0,0,0.06454053199968257
+Grid S16,8113,server node,12.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.11052233199961847
+Grid S16,8113,server node,12.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.13244695799994588
+Grid S16,8113,server node,12.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.12908780099996875
+Grid S16,8113,server node,15.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.17410910800026613
+Grid S16,8113,server node,15.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.147405026999877
+Grid S16,8113,server node,15.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.12846258699983082
+Grid S16,8113,transit switch,10.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.0056772210000417545
+Grid S16,8113,transit switch,10.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,transit switch,10.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0015120940001907002
+Grid S16,8113,transit switch,9.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.006455844000356592
+Grid S16,8113,transit switch,9.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,transit switch,9.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0016485930000271765
+Grid S16,8113,transit switch,4.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005628677000004245
+Grid S16,8113,transit switch,4.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8113,transit switch,4.0,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.004628941000191844
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005528940000203875
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006557807000262983
+Grid S16,8114,1 link,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.006065881999802514
+Grid S16,8114,1 link,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,1 link,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.004860273000304005
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005589234000126453
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.003783965999900829
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005343875999642478
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004471873000056803
+Grid S16,8114,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007422906000101648
+Grid S16,8114,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.007507787000122335
+Grid S16,8114,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.006603241999982856
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009593815000243922
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0061220000002322195
+Grid S16,8114,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.006360775999837642
+Grid S16,8114,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.006328245999611681
+Grid S16,8114,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.006089628999689012
+Grid S16,8114,1 link,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.008430888000020786
+Grid S16,8114,1 link,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,1 link,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.005466612999953213
+Grid S16,8114,2 links,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.00580344599984528
+Grid S16,8114,2 links,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.005610058000002027
+Grid S16,8114,2 links,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005708267000045453
+Grid S16,8114,2 links,,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.007822293000117497
+Grid S16,8114,2 links,,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,2 links,,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.003430010000101902
+Grid S16,8114,2 links,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.006418153000140592
+Grid S16,8114,2 links,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,2 links,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.005029829000250174
+Grid S16,8114,2 links,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.00630160499986232
+Grid S16,8114,2 links,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,2 links,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.005355331000373553
+Grid S16,8114,2 links,,3,6,3,3,2,1,3,unrestricted,1,re-route,0,3,0,3,0.010130037000180891
+Grid S16,8114,2 links,,3,6,3,3,2,1,3,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,2 links,,3,6,3,3,2,1,3,policy-aware,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,server node,3.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.12519376999989618
+Grid S16,8114,server node,3.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,server node,3.0,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004275240999959351
+Grid S16,8114,server node,12.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.11434422699994684
+Grid S16,8114,server node,12.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.12685027599991372
+Grid S16,8114,server node,12.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1130419900000561
+Grid S16,8114,server node,15.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.09963467399984438
+Grid S16,8114,server node,15.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.09927121900000202
+Grid S16,8114,server node,15.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.09846991699987484
+Grid S16,8114,transit switch,10.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.0058250790002603026
+Grid S16,8114,transit switch,10.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,transit switch,10.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0018003519999183482
+Grid S16,8114,transit switch,9.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005238261000158673
+Grid S16,8114,transit switch,9.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,transit switch,9.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0022118619999673683
+Grid S16,8114,transit switch,4.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.0064989849997800775
+Grid S16,8114,transit switch,4.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8114,transit switch,4.0,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.0036073839996788593
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009815582999635808
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0067296350002834515
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.0068543739998858655
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.00676323500010767
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.0066488019997450465
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.006776055000045744
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.006685034999918571
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007075033000091935
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.00807228000030591
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.005728704999910406
+Grid S16,8115,1 link,,3,6,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.008485775999815814
+Grid S16,8115,1 link,,3,6,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,1 link,,3,6,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.006093138999858638
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.008197088000088115
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0058976110003641224
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.0071987429996625
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.006921387000147661
+Grid S16,8115,1 link,,3,6,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.00687632900007884
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.013996496999880037
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,1 link,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006345254000279965
+Grid S16,8115,2 links,,3,6,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.00643662399988898
+Grid S16,8115,2 links,,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,2 links,,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0047669860000496556
+Grid S16,8115,2 links,,3,6,3,3,3,0,3,unrestricted,1,re-route,0,3,0,3,0.008102924000013445
+Grid S16,8115,2 links,,3,6,3,3,3,0,3,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,2 links,,3,6,3,3,3,0,3,policy-aware,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,2 links,,3,6,3,3,2,0,2,unrestricted,1,re-route,0,3,0,2,0.00616708400002608
+Grid S16,8115,2 links,,3,6,3,3,2,0,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,2 links,,3,6,3,3,2,0,2,policy-aware,1,re-route,2,1,0,0,0.0029558390001511725
+Grid S16,8115,2 links,,3,6,3,3,2,1,2,unrestricted,1,re-route,0,3,0,2,0.008025490999898466
+Grid S16,8115,2 links,,3,6,3,3,2,1,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,2 links,,3,6,3,3,2,1,2,policy-aware,1,re-route,2,1,0,0,0.0022679159997096576
+Grid S16,8115,2 links,,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.008135720000154834
+Grid S16,8115,2 links,,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,2 links,,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.002387764000104653
+Grid S16,8115,server node,0.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.16889689700019517
+Grid S16,8115,server node,0.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,server node,0.0,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004010865000054764
+Grid S16,8115,server node,3.0,3,6,3,3,0,1,1,unrestricted,1,re-decision,0,3,0,1,0.12113440099983563
+Grid S16,8115,server node,3.0,3,6,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,server node,3.0,3,6,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.004047944999911124
+Grid S16,8115,server node,15.0,3,6,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.09884989800002586
+Grid S16,8115,server node,15.0,3,6,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.1299786919998951
+Grid S16,8115,server node,15.0,3,6,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.10076169500007381
+Grid S16,8115,transit switch,10.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005221162999987428
+Grid S16,8115,transit switch,10.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,transit switch,10.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0024157590000868367
+Grid S16,8115,transit switch,9.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005167063000044436
+Grid S16,8115,transit switch,9.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,transit switch,9.0,3,6,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0020041979996676673
+Grid S16,8115,transit switch,4.0,3,6,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.005958264000128111
+Grid S16,8115,transit switch,4.0,3,6,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+Grid S16,8115,transit switch,4.0,3,6,3,3,0,2,2,policy-aware,1,re-route,1,2,0,0,0.004102526000224316
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008996838000257412
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008244745999945735
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.009203359000366618
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.013751298999977735
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.011225690000173927
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.009861725000064325
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.011292541999864625
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00804978599990136
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009899723000216909
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0074674279999271675
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009653044999595295
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007302141999844025
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009943985000063549
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007961254000292683
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.010955526999623544
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.01195098300013342
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.011809779000031995
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01608080500000142
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008910108999771182
+GENIND-S,1,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.00920988000007128
+GENIND-S,1,2 links,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.00828457800025717
+GENIND-S,1,2 links,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008181395000065095
+GENIND-S,1,2 links,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.008106372999918676
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.010767254999791476
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006500511000012921
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.010740440000063245
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007006722999904014
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009081348000108846
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,2 links,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00637066799981767
+GENIND-S,1,2 links,,3,3,3,0,0,2,2,unrestricted,1,re-route,0,3,0,2,0.01025213499997335
+GENIND-S,1,2 links,,3,3,3,0,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,2 links,,3,3,3,0,0,2,2,policy-aware,1,re-route,2,1,0,0,0.0038172210001903295
+GENIND-S,1,server node,3.0,3,3,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.1574082920001274
+GENIND-S,1,server node,3.0,3,3,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.13754019999987577
+GENIND-S,1,server node,3.0,3,3,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.13189799199972185
+GENIND-S,1,server node,4.0,3,3,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.12896863900004973
+GENIND-S,1,server node,4.0,3,3,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.16996897799981525
+GENIND-S,1,server node,4.0,3,3,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.14191800199978388
+GENIND-S,1,server node,5.0,3,3,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.10642376899977535
+GENIND-S,1,server node,5.0,3,3,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.10770884700013994
+GENIND-S,1,server node,5.0,3,3,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.13141839299987623
+GENIND-S,1,transit switch,47.0,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.008939568000187137
+GENIND-S,1,transit switch,47.0,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,transit switch,47.0,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006148235000182467
+GENIND-S,1,transit switch,11.0,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009684408000339317
+GENIND-S,1,transit switch,11.0,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,transit switch,11.0,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.008773343000029854
+GENIND-S,1,transit switch,10.0,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.010602374999962194
+GENIND-S,1,transit switch,10.0,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,1,transit switch,10.0,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.011564585999622068
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.011570447999929456
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006856380000044737
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009726154999952996
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007694133999848418
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01222518599979594
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.009286862999942969
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.010950810999929672
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.019818649000171717
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.010988470999564015
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.017519289000119898
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008914795000237064
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.009543882999878406
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.011196964000191656
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.008201959999951214
+GENIND-S,2,1 link,,3,4,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.010258491000058712
+GENIND-S,2,1 link,,3,4,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,1 link,,3,4,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.010507923000204755
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.009189810999941983
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.012274307000097906
+GENIND-S,2,1 link,,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.01508254999998826
+GENIND-S,2,2 links,,3,4,3,0,0,2,2,unrestricted,1,re-route,0,3,0,2,0.009863217000201985
+GENIND-S,2,2 links,,3,4,3,0,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,2 links,,3,4,3,0,0,2,2,policy-aware,1,re-route,2,1,0,0,0.005323846000010235
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009327008000127535
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0073632260000522365
+GENIND-S,2,2 links,,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008533298000202194
+GENIND-S,2,2 links,,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008612804999756918
+GENIND-S,2,2 links,,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.008701477000158775
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009546941999815317
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007459916000243538
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.010049348999928043
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,2 links,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.005440897999960725
+GENIND-S,2,server node,2.0,3,4,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.14391333799994754
+GENIND-S,2,server node,2.0,3,4,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.17535634800015032
+GENIND-S,2,server node,2.0,3,4,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.194309733999944
+GENIND-S,2,server node,3.0,3,4,3,0,0,0,0,unrestricted,0,-,0,0,3,0,0.2730688609999561
+GENIND-S,2,server node,3.0,3,4,3,0,0,0,0,strict-only,0,-,0,0,3,0,0.240617297999961
+GENIND-S,2,server node,3.0,3,4,3,0,0,0,0,policy-aware,0,-,0,0,3,0,0.31146496099972865
+GENIND-S,2,server node,5.0,3,4,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.18864392099976612
+GENIND-S,2,server node,5.0,3,4,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.15980839899975763
+GENIND-S,2,server node,5.0,3,4,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.13181210899983853
+GENIND-S,2,transit switch,4.0,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008623218999673554
+GENIND-S,2,transit switch,4.0,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008284901000024547
+GENIND-S,2,transit switch,4.0,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.008628492999832815
+GENIND-S,2,transit switch,21.0,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01082552499974554
+GENIND-S,2,transit switch,21.0,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,transit switch,21.0,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007116236999991088
+GENIND-S,2,transit switch,19.0,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009511266000117757
+GENIND-S,2,transit switch,19.0,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,2,transit switch,19.0,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007175968999945326
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008974375999969197
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.009611572999801865
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.008942488999764464
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01363895299982687
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.023113891999855696
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014142410000204109
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006705219000195939
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.013073718999748962
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.008148883999638201
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.010082065999995393
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007577192000098876
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.010903052000230673
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.013249878999886278
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.010362765000081708
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.009567130000050383
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.009113637000154995
+GENIND-S,3,1 link,,3,4,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.00914564300001075
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.010047231000044121
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,1 link,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0069349440000223694
+GENIND-S,3,2 links,,3,4,3,0,0,2,1,unrestricted,1,re-route,0,3,0,1,0.012035394000122324
+GENIND-S,3,2 links,,3,4,3,0,0,2,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,2 links,,3,4,3,0,0,2,1,policy-aware,1,re-route,1,2,0,0,0.008653791000142519
+GENIND-S,3,2 links,,3,4,3,0,0,2,2,unrestricted,1,re-route,0,3,0,2,0.009766359999957785
+GENIND-S,3,2 links,,3,4,3,0,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,2 links,,3,4,3,0,0,2,2,policy-aware,1,re-route,2,1,0,0,0.003432085999975243
+GENIND-S,3,2 links,,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009084442000130366
+GENIND-S,3,2 links,,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,2 links,,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006196502999955555
+GENIND-S,3,2 links,,3,4,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.00845332100016094
+GENIND-S,3,2 links,,3,4,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,2 links,,3,4,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.008615641999767831
+GENIND-S,3,2 links,,3,4,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.009014105999995081
+GENIND-S,3,2 links,,3,4,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,2 links,,3,4,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.009608980000393785
+GENIND-S,3,server node,0.0,3,4,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.14006286499989073
+GENIND-S,3,server node,0.0,3,4,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.15404382500037173
+GENIND-S,3,server node,0.0,3,4,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.15381770400017558
+GENIND-S,3,server node,3.0,3,4,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.2309211739998318
+GENIND-S,3,server node,3.0,3,4,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.19634995500018704
+GENIND-S,3,server node,3.0,3,4,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1471359349998238
+GENIND-S,3,server node,4.0,3,4,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.15924690200017722
+GENIND-S,3,server node,4.0,3,4,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.15514387200028068
+GENIND-S,3,server node,4.0,3,4,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1594802639997397
+GENIND-S,3,transit switch,16.0,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01100594799981991
+GENIND-S,3,transit switch,16.0,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,transit switch,16.0,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006980245000249852
+GENIND-S,3,transit switch,27.0,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.009690741999747843
+GENIND-S,3,transit switch,27.0,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,transit switch,27.0,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00656298500007324
+GENIND-S,3,transit switch,18.0,3,4,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007598619999953371
+GENIND-S,3,transit switch,18.0,3,4,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,3,transit switch,18.0,3,4,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.003856276000078651
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.006303326000306697
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.006002420000186248
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005919232999985979
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,unrestricted,0,-,0,0,3,0,0.4162619550002091
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,strict-only,0,-,0,0,3,0,0.440354422999917
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,policy-aware,0,-,0,0,3,0,0.42339580099996965
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,unrestricted,0,-,0,0,3,0,0.514676498999961
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,policy-aware,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,unrestricted,0,-,0,0,3,0,0.4435247499995967
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,strict-only,0,-,0,0,3,0,0.4051541400003771
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,policy-aware,0,-,0,0,3,0,0.43265926899994156
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.0057912899997063505
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.005473213999721338
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005316540999956487
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007150450000153796
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,policy-aware,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,unrestricted,0,-,0,0,3,0,0.4727212090001558
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,1 link,,3,1,1,0,0,1,1,policy-aware,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.005303062000166392
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.005453442000089126
+GENIND-S,4,1 link,,3,1,1,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005561933000080899
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.002729797000029066
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.0026152810000894533
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.002536532000249281
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,unrestricted,0,-,0,0,3,0,0.07474556699980894
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,strict-only,0,-,0,0,3,0,0.07173777800016978
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,policy-aware,0,-,0,0,3,0,0.06879016499988211
+GENIND-S,4,2 links,,3,1,1,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0062977120001050935
+GENIND-S,4,2 links,,3,1,1,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,2 links,,3,1,1,0,0,1,1,policy-aware,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,unrestricted,0,-,0,0,3,0,0.07161489700001766
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,strict-only,0,-,0,0,3,0,0.07110604399986187
+GENIND-S,4,2 links,,3,1,1,0,0,0,0,policy-aware,0,-,0,0,3,0,0.0693686859999616
+GENIND-S,4,2 links,,3,1,1,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.005203473999699781
+GENIND-S,4,2 links,,3,1,1,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,2 links,,3,1,1,0,0,1,1,policy-aware,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,server node,0.0,3,1,1,0,0,0,0,unrestricted,0,-,0,0,3,0,0.059667326000180765
+GENIND-S,4,server node,0.0,3,1,1,0,0,0,0,strict-only,0,-,0,0,3,0,0.057828842000162695
+GENIND-S,4,server node,0.0,3,1,1,0,0,0,0,policy-aware,0,-,0,0,3,0,0.05664727200019115
+GENIND-S,4,server node,2.0,3,1,1,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.27563787299959586
+GENIND-S,4,server node,2.0,3,1,1,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.27755327600016244
+GENIND-S,4,server node,2.0,3,1,1,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.27936367700021947
+GENIND-S,4,server node,4.0,3,1,1,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.2992548139995961
+GENIND-S,4,server node,4.0,3,1,1,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.326915081000152
+GENIND-S,4,server node,4.0,3,1,1,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.2852782869999828
+GENIND-S,4,transit switch,6.0,3,1,1,0,0,1,1,unrestricted,0,-,0,0,3,0,0.5128673889998936
+GENIND-S,4,transit switch,6.0,3,1,1,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,transit switch,6.0,3,1,1,0,0,1,1,policy-aware,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,transit switch,5.0,3,1,1,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.005187995999676787
+GENIND-S,4,transit switch,5.0,3,1,1,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.005131315000198811
+GENIND-S,4,transit switch,5.0,3,1,1,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.005019207000259485
+GENIND-S,4,transit switch,7.0,3,1,1,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007810628999777691
+GENIND-S,4,transit switch,7.0,3,1,1,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,4,transit switch,7.0,3,1,1,0,0,1,1,policy-aware,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.017003665999709483
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.012823410000237345
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.014755499999864696
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.014764041000034922
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014558286000010412
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.013557651000155602
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.013361533000079362
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.013465688999986014
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0173971179997352
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.011319922999973642
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.013046492999819748
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.013040675999945961
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.013212561999807804
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.00978226999995968
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.009460361000037665
+GENIND-S,6,1 link,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.009540652999930899
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015284253000118042
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006725642000219523
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015987585999937437
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,1 link,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.012934928000049695
+GENIND-S,6,2 links,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.013048494000031496
+GENIND-S,6,2 links,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.012854918999892107
+GENIND-S,6,2 links,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.012931672999911825
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014373127999988355
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.011299421000330767
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015524196000114898
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006702942000174517
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01338520499984952
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,2 links,,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.01148515100021541
+GENIND-S,6,2 links,,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.012923420000333863
+GENIND-S,6,2 links,,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.012857584999892424
+GENIND-S,6,2 links,,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014103932999660174
+GENIND-S,6,server node,0.0,3,3,3,0,0,0,0,unrestricted,0,-,0,0,3,0,0.1869278590002068
+GENIND-S,6,server node,0.0,3,3,3,0,0,0,0,strict-only,0,-,0,0,3,0,0.1908040919997802
+GENIND-S,6,server node,0.0,3,3,3,0,0,0,0,policy-aware,0,-,0,0,3,0,0.17938596699968912
+GENIND-S,6,server node,4.0,3,3,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.12566600199988898
+GENIND-S,6,server node,4.0,3,3,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.11117633100002422
+GENIND-S,6,server node,4.0,3,3,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.12783182199973453
+GENIND-S,6,server node,5.0,3,3,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.17775472299990724
+GENIND-S,6,server node,5.0,3,3,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.16220639600032882
+GENIND-S,6,server node,5.0,3,3,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.164400692000072
+GENIND-S,6,transit switch,63.0,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.008286890999897878
+GENIND-S,6,transit switch,63.0,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,transit switch,63.0,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.0045676260001528135
+GENIND-S,6,transit switch,65.0,3,3,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0043807819997709885
+GENIND-S,6,transit switch,65.0,3,3,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GENIND-S,6,transit switch,65.0,3,3,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00427331899982164
+GENIND-S,6,transit switch,28.0,3,3,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008656908000375552
+GENIND-S,6,transit switch,28.0,3,3,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008223808999900939
+GENIND-S,6,transit switch,28.0,3,3,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007852080999782629
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.017138935000275524
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.017821529999764607
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.015310983999825112
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01457742299999154
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.014503532000162522
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.019527766999999585
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.014548758000273665
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.014975399000377365
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.015158573000007891
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.01497400199968979
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.015014865000011923
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.012658010999984981
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.014679717000035453
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.017672543000117003
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.006722118999732629
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.0067770579998978064
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.006715874999827065
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.009678919999714708
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.015872529999796825
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.016121376999763015
+GeNESIS-EPIC,993,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.016291642000396678
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.018320178000067244
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007237694999730593
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.014220136999938404
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.014675743999760016
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014259440000387258
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.017996331000176724
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.01874047100000098
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.01832332799995129
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,2,1,unrestricted,1,re-route,0,3,0,1,0.015331899000102567
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,2,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,2,1,policy-aware,1,re-route,1,2,0,0,0.007578547000321123
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0186663370000133
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.012528983000265725
+GeNESIS-EPIC,993,server node,0.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.11571084700017309
+GeNESIS-EPIC,993,server node,0.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.11699233599983927
+GeNESIS-EPIC,993,server node,0.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.13111341400008314
+GeNESIS-EPIC,993,server node,1.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.14474420700025803
+GeNESIS-EPIC,993,server node,1.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.13573314199993547
+GeNESIS-EPIC,993,server node,1.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1423232239999379
+GeNESIS-EPIC,993,server node,69.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.18329329400012284
+GeNESIS-EPIC,993,server node,69.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.18722333100004107
+GeNESIS-EPIC,993,server node,69.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1856765840002481
+GeNESIS-EPIC,993,transit switch,76.0,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.015210027999728482
+GeNESIS-EPIC,993,transit switch,76.0,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.014612658999794803
+GeNESIS-EPIC,993,transit switch,76.0,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014841646999684599
+GeNESIS-EPIC,993,transit switch,89.0,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.015389298999707535
+GeNESIS-EPIC,993,transit switch,89.0,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,transit switch,89.0,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.014605988000312209
+GeNESIS-EPIC,993,transit switch,60.0,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.018388522999885026
+GeNESIS-EPIC,993,transit switch,60.0,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,993,transit switch,60.0,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007230712999898969
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.008501279000029172
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007595881999804988
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.00777736999998524
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007509330000175396
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007531584999924235
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008007714000086708
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007984080000369431
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.00666580500001146
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0067207790002612455
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007191396000052919
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007465769000191358
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007380298000043695
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007299211000372452
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007535829999596899
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007568715000161319
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007498784999825148
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.007645622000381991
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.0076502130000335455
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007333842999742046
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007784892000017862
+GeNESIS-EPIC,994,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.008042889000080322
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007131262999791943
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.0073197080000682035
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007281902999693557
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007278265999957512
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007164800999817089
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007426675999795407
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007261278999976639
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007564371000171377
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007289991000106966
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.007402754999930039
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,2 links,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.011890703000062786
+GeNESIS-EPIC,994,server node,0.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.1328885299999456
+GeNESIS-EPIC,994,server node,0.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.13276874700022745
+GeNESIS-EPIC,994,server node,0.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.13234122900030343
+GeNESIS-EPIC,994,server node,1.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.16815191400019103
+GeNESIS-EPIC,994,server node,1.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.16815863100009665
+GeNESIS-EPIC,994,server node,1.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.17118218799987517
+GeNESIS-EPIC,994,server node,70.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.20713199000010718
+GeNESIS-EPIC,994,server node,70.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.16423542099983024
+GeNESIS-EPIC,994,server node,70.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.16445993399975123
+GeNESIS-EPIC,994,transit switch,79.0,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007780899999943358
+GeNESIS-EPIC,994,transit switch,79.0,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007649539999874833
+GeNESIS-EPIC,994,transit switch,79.0,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007617763999860472
+GeNESIS-EPIC,994,transit switch,81.0,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.008946096999807196
+GeNESIS-EPIC,994,transit switch,81.0,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,transit switch,81.0,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.007959259000017482
+GeNESIS-EPIC,994,transit switch,61.0,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.0075764130001516605
+GeNESIS-EPIC,994,transit switch,61.0,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,994,transit switch,61.0,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.007447287000104552
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.00800446599987481
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.008862093000061577
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.010210584000105882
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00742993399990155
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007639700999789056
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007705303999955504
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007707298999775958
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.007993014000021503
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.007804146000125911
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.00830059899999469
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.00810997700000371
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.008245406999776606
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.007964814999922964
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.008186335999653238
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.00787288699984856
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.008002222999948572
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.008329960000082792
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.00852539599964075
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,1 link,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.007949708000069222
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.008191352999801893
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.008041707000302267
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,2,0,unrestricted,1,re-route,0,3,0,0,0.008968521000042529
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,2,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,2,0,policy-aware,1,re-route,0,3,0,0,0.00829634999990958
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007682068000121944
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007722221999756584
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.007220437000341917
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.007756963999781874
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01082170000017868
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007923650000066118
+GeNESIS-EPIC,995,server node,0.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.15946237099979044
+GeNESIS-EPIC,995,server node,0.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.15834352599995327
+GeNESIS-EPIC,995,server node,0.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1536212260002685
+GeNESIS-EPIC,995,server node,1.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.1490976239997508
+GeNESIS-EPIC,995,server node,1.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.14802606700004617
+GeNESIS-EPIC,995,server node,1.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1468585309999071
+GeNESIS-EPIC,995,server node,70.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.145794652999939
+GeNESIS-EPIC,995,server node,70.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.13959553299991967
+GeNESIS-EPIC,995,server node,70.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.13860764800028846
+GeNESIS-EPIC,995,transit switch,66.0,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.007629252000242559
+GeNESIS-EPIC,995,transit switch,66.0,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,995,transit switch,66.0,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.007643568000275991
+GeNESIS-EPIC,995,transit switch,98.0,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007962571000007301
+GeNESIS-EPIC,995,transit switch,98.0,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.00786438300019654
+GeNESIS-EPIC,995,transit switch,98.0,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007794399999966117
+GeNESIS-EPIC,995,transit switch,76.0,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007253051000134292
+GeNESIS-EPIC,995,transit switch,76.0,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007592046999889135
+GeNESIS-EPIC,995,transit switch,76.0,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007316739000089001
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.008015207999960694
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007942511000237573
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007790407999891613
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007786649000081525
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007671272999687062
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007926919000055932
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0074709309997160744
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007168283999817504
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007721166999999696
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007989131000158523
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007663692000278388
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007658986000024015
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007068071000048803
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.00812637499984703
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007490637000046263
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007580794999739737
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.0076262309999037825
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007644718000392459
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007326563000333408
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,1 link,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007512188999953651
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007535966999967059
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00706316700006937
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007233904000258917
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007146847000058187
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.007885748000262538
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.00753909399963959
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.0075735340001301665
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.007357574000252498
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.0072390340001220466
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.007559106000371685
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.0074798149998969166
+GeNESIS-EPIC,996,2 links,,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007731908000096155
+GeNESIS-EPIC,996,server node,0.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.15065282099976685
+GeNESIS-EPIC,996,server node,0.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.14836374400010754
+GeNESIS-EPIC,996,server node,0.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.16280563999998776
+GeNESIS-EPIC,996,server node,1.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.17396375099997385
+GeNESIS-EPIC,996,server node,1.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.20841074100007972
+GeNESIS-EPIC,996,server node,1.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.18660240799999883
+GeNESIS-EPIC,996,server node,70.0,3,6,3,0,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.16690931499988437
+GeNESIS-EPIC,996,server node,70.0,3,6,3,0,0,0,0,strict-only,1,re-decision,0,3,0,0,0.1799920979997296
+GeNESIS-EPIC,996,server node,70.0,3,6,3,0,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.18374295400008123
+GeNESIS-EPIC,996,transit switch,80.0,3,6,3,0,0,0,0,unrestricted,1,re-route,0,3,0,0,0.009167658000023948
+GeNESIS-EPIC,996,transit switch,80.0,3,6,3,0,0,0,0,strict-only,1,re-route,0,3,0,0,0.009514119999948889
+GeNESIS-EPIC,996,transit switch,80.0,3,6,3,0,0,0,0,policy-aware,1,re-route,0,3,0,0,0.007650627000202803
+GeNESIS-EPIC,996,transit switch,67.0,3,6,3,0,0,1,0,unrestricted,1,re-route,0,3,0,0,0.00827784300008716
+GeNESIS-EPIC,996,transit switch,67.0,3,6,3,0,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,transit switch,67.0,3,6,3,0,0,1,0,policy-aware,1,re-route,0,3,0,0,0.007557251999969594
+GeNESIS-EPIC,996,transit switch,61.0,3,6,3,0,0,1,1,unrestricted,1,re-route,0,3,0,1,0.0085903449999023
+GeNESIS-EPIC,996,transit switch,61.0,3,6,3,0,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-EPIC,996,transit switch,61.0,3,6,3,0,0,1,1,policy-aware,1,re-route,1,2,0,0,0.007932856000024913
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,1,unrestricted,1,re-route,0,3,0,1,0.021955129000161833
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,1,policy-aware,1,re-route,1,2,0,0,0.019841685999836045
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,0,0,unrestricted,1,re-route,0,3,0,0,0.023141699000007065
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,0,0,strict-only,1,re-route,0,3,0,0,0.022659926999949676
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,0,0,policy-aware,1,re-route,0,3,0,0,0.016161418999672605
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015138481000121828
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014767579999897862
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01563163800028633
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,0,0,strict-only,1,re-route,0,3,0,0,0.015427306999754364
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,0,0,policy-aware,1,re-route,0,3,0,0,0.015321467999910965
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,unrestricted,1,re-route,0,3,0,0,0.015952381000261084
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,policy-aware,1,re-route,0,3,0,0,0.015398000000004686
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,unrestricted,1,re-route,0,3,0,0,0.015604527000050439
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,policy-aware,1,re-route,0,3,0,0,0.015503024999816262
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,unrestricted,1,re-route,0,3,0,0,0.01532846200007043
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,1 link,,3,18,3,5,0,1,0,policy-aware,1,re-route,0,3,0,0,0.015239717999975255
+GeNESIS-SWaT,289,1 link,,3,18,3,5,2,0,0,unrestricted,1,re-route,0,3,0,0,0.01512372300021525
+GeNESIS-SWaT,289,1 link,,3,18,3,5,2,0,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,1 link,,3,18,3,5,2,0,0,policy-aware,1,re-route,0,3,0,0,0.014564371000233223
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,unrestricted,1,re-route,0,3,0,0,0.014870450000216806
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,policy-aware,1,re-route,0,3,0,0,0.014494592000119155
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,unrestricted,1,re-route,0,3,0,0,0.01370658000041658
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,policy-aware,1,re-route,0,3,0,0,0.013742401999934373
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,1,unrestricted,1,re-route,0,3,0,1,0.013385844999902474
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,1,policy-aware,1,re-route,1,2,0,0,0.012426598999809357
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,unrestricted,1,re-route,0,3,0,0,0.014184758000283182
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,policy-aware,1,re-route,0,3,0,0,0.013762243000201124
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,unrestricted,1,re-route,0,3,0,0,0.013041921999956685
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,2 links,,3,18,3,5,0,1,0,policy-aware,1,re-route,0,3,0,0,0.015034702999855654
+GeNESIS-SWaT,289,server node,0.0,3,18,3,5,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.21878094300018347
+GeNESIS-SWaT,289,server node,0.0,3,18,3,5,0,0,0,strict-only,1,re-decision,0,3,0,0,0.19460889099991618
+GeNESIS-SWaT,289,server node,0.0,3,18,3,5,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.20646437100003823
+GeNESIS-SWaT,289,server node,1.0,3,18,3,5,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.23449440499962293
+GeNESIS-SWaT,289,server node,1.0,3,18,3,5,0,0,0,strict-only,1,re-decision,0,3,0,0,0.20263034400022661
+GeNESIS-SWaT,289,server node,1.0,3,18,3,5,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.2051413069998489
+GeNESIS-SWaT,289,server node,101.0,3,18,3,5,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.23378662899995106
+GeNESIS-SWaT,289,server node,101.0,3,18,3,5,0,0,0,strict-only,1,re-decision,0,3,0,0,0.22872561800022595
+GeNESIS-SWaT,289,server node,101.0,3,18,3,5,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.23770823800032304
+GeNESIS-SWaT,289,transit switch,125.0,3,18,3,5,0,2,0,unrestricted,1,re-route,0,3,0,0,0.014670107999791071
+GeNESIS-SWaT,289,transit switch,125.0,3,18,3,5,0,2,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,transit switch,125.0,3,18,3,5,0,2,0,policy-aware,1,re-route,0,3,0,0,0.015044551000300999
+GeNESIS-SWaT,289,transit switch,84.0,3,18,3,5,0,2,0,unrestricted,1,re-route,0,3,0,0,0.01879269099981684
+GeNESIS-SWaT,289,transit switch,84.0,3,18,3,5,0,2,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,transit switch,84.0,3,18,3,5,0,2,0,policy-aware,1,re-route,0,3,0,0,0.015900504999990517
+GeNESIS-SWaT,289,transit switch,93.0,3,18,3,5,0,2,2,unrestricted,1,re-route,0,3,0,2,0.02231696400031069
+GeNESIS-SWaT,289,transit switch,93.0,3,18,3,5,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,289,transit switch,93.0,3,18,3,5,0,2,2,policy-aware,1,re-route,1,2,0,0,0.015763966999656986
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,0,0,unrestricted,1,re-route,0,3,0,0,0.015697465000357624
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,0,0,strict-only,1,re-route,0,3,0,0,0.014881091999995988
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,0,0,policy-aware,1,re-route,0,3,0,0,0.01546671599999172
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015636364999863872
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014609469999868452
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015304546999686863
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014542985000389308
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,unrestricted,1,re-route,0,3,0,0,0.015530708999904164
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,policy-aware,1,re-route,0,3,0,0,0.015523402000326314
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,unrestricted,1,re-route,0,3,0,0,0.014813867000157188
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,policy-aware,1,re-route,0,3,0,0,0.014949883000099362
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,unrestricted,1,re-route,0,3,0,0,0.014934506000372494
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,1,0,policy-aware,1,re-route,0,3,0,0,0.014585186000203976
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01481288000013592
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,0,0,strict-only,1,re-route,0,3,0,0,0.015423786000155815
+GeNESIS-SWaT,290,1 link,,3,18,3,4,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014576008999938495
+GeNESIS-SWaT,290,1 link,,3,18,3,4,2,0,1,unrestricted,1,re-route,0,3,0,1,0.015342894999776036
+GeNESIS-SWaT,290,1 link,,3,18,3,4,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,1 link,,3,18,3,4,2,0,1,policy-aware,1,re-route,1,2,0,0,0.024707040000066627
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,unrestricted,1,re-route,0,3,0,0,0.023524919999999838
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,policy-aware,1,re-route,0,3,0,0,0.023472834000131115
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,1,unrestricted,1,re-route,0,3,0,1,0.020921611999710876
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,1,policy-aware,1,re-route,1,2,0,0,0.02238593399988531
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,unrestricted,1,re-route,0,3,0,0,0.021578430000317894
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,policy-aware,1,re-route,0,3,0,0,0.02067907499986177
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01570437899999888
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,0,0,strict-only,1,re-route,0,3,0,0,0.013099360000069282
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,0,0,policy-aware,1,re-route,0,3,0,0,0.013129894000030617
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,unrestricted,1,re-route,0,3,0,0,0.012884813999789912
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,2 links,,3,18,3,4,0,1,0,policy-aware,1,re-route,0,3,0,0,0.012548813999728736
+GeNESIS-SWaT,290,server node,0.0,3,18,3,4,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.18239712200011127
+GeNESIS-SWaT,290,server node,0.0,3,18,3,4,0,0,0,strict-only,1,re-decision,0,3,0,0,0.18053486999997403
+GeNESIS-SWaT,290,server node,0.0,3,18,3,4,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.1811561449999317
+GeNESIS-SWaT,290,server node,1.0,3,18,3,4,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.2076522140000634
+GeNESIS-SWaT,290,server node,1.0,3,18,3,4,0,0,0,strict-only,1,re-decision,0,3,0,0,0.20749053100007586
+GeNESIS-SWaT,290,server node,1.0,3,18,3,4,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.20704914400039343
+GeNESIS-SWaT,290,server node,101.0,3,18,3,4,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.1946490380000796
+GeNESIS-SWaT,290,server node,101.0,3,18,3,4,0,0,0,strict-only,1,re-decision,0,3,0,0,0.21531534099995042
+GeNESIS-SWaT,290,server node,101.0,3,18,3,4,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.21475261400019008
+GeNESIS-SWaT,290,transit switch,131.0,3,18,3,4,0,1,0,unrestricted,1,re-route,0,3,0,0,0.014609395999741537
+GeNESIS-SWaT,290,transit switch,131.0,3,18,3,4,0,1,0,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,transit switch,131.0,3,18,3,4,0,1,0,policy-aware,1,re-route,0,3,0,0,0.014417157000025327
+GeNESIS-SWaT,290,transit switch,137.0,3,18,3,4,0,0,0,unrestricted,1,re-route,0,3,0,0,0.014743255999746907
+GeNESIS-SWaT,290,transit switch,137.0,3,18,3,4,0,0,0,strict-only,1,re-route,0,3,0,0,0.014824102000147832
+GeNESIS-SWaT,290,transit switch,137.0,3,18,3,4,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014674390999971365
+GeNESIS-SWaT,290,transit switch,121.0,3,18,3,4,0,2,2,unrestricted,1,re-route,0,3,0,2,0.01454487799992421
+GeNESIS-SWaT,290,transit switch,121.0,3,18,3,4,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,290,transit switch,121.0,3,18,3,4,0,2,2,policy-aware,1,re-route,1,2,0,0,0.014362893999987136
+GeNESIS-SWaT,291,1 link,,3,18,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.015055549999942741
+GeNESIS-SWaT,291,1 link,,3,18,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,1 link,,3,18,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.01504727700012154
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015342133999638463
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014601252999909775
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.014919153999926493
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.015077505000135716
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014754459999949177
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01462782699991294
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014515926000058244
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014479790999757824
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014404165000087232
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.015071492000060971
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.01464138900018952
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.01574471599997196
+GeNESIS-SWaT,291,1 link,,3,18,3,3,2,0,1,unrestricted,1,re-route,0,3,0,1,0.014591504999771132
+GeNESIS-SWaT,291,1 link,,3,18,3,3,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,1 link,,3,18,3,3,2,0,1,policy-aware,1,re-route,1,2,0,0,0.014209271999789053
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01471904399977575
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.01448554900025556
+GeNESIS-SWaT,291,1 link,,3,18,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014786109000397119
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014518342999963352
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014932772000065597
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,2,unrestricted,1,re-route,0,3,0,2,0.014928116000191949
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,2,policy-aware,1,re-route,2,1,0,0,0.013600604999737698
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,1,unrestricted,1,re-route,0,3,0,1,0.014860480000152165
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,1,policy-aware,1,re-route,1,2,0,0,0.01558134400011113
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,1,unrestricted,1,re-route,0,3,0,1,0.014672252999844204
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,2 links,,3,18,3,3,0,2,1,policy-aware,1,re-route,1,2,0,0,0.01449265800010835
+GeNESIS-SWaT,291,2 links,,3,18,3,3,2,1,1,unrestricted,1,re-route,0,3,0,1,0.014997486000083882
+GeNESIS-SWaT,291,2 links,,3,18,3,3,2,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,2 links,,3,18,3,3,2,1,1,policy-aware,1,re-route,1,2,0,0,0.014962286000354652
+GeNESIS-SWaT,291,server node,0.0,3,18,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.21722100300030434
+GeNESIS-SWaT,291,server node,0.0,3,18,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.21802950500023144
+GeNESIS-SWaT,291,server node,0.0,3,18,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.21658811999986938
+GeNESIS-SWaT,291,server node,1.0,3,18,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.1765855969997574
+GeNESIS-SWaT,291,server node,1.0,3,18,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.175116103000164
+GeNESIS-SWaT,291,server node,1.0,3,18,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.190943034999691
+GeNESIS-SWaT,291,server node,101.0,3,18,3,3,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.20332160399993882
+GeNESIS-SWaT,291,server node,101.0,3,18,3,3,0,0,0,strict-only,1,re-decision,0,3,0,0,0.2035847309998644
+GeNESIS-SWaT,291,server node,101.0,3,18,3,3,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.2063558979998561
+GeNESIS-SWaT,291,transit switch,142.0,3,18,3,3,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01475686300000234
+GeNESIS-SWaT,291,transit switch,142.0,3,18,3,3,0,0,0,strict-only,1,re-route,0,3,0,0,0.014542350000283477
+GeNESIS-SWaT,291,transit switch,142.0,3,18,3,3,0,0,0,policy-aware,1,re-route,0,3,0,0,0.01438402199983102
+GeNESIS-SWaT,291,transit switch,116.0,3,18,3,3,0,2,1,unrestricted,1,re-route,0,3,0,1,0.014643104000242602
+GeNESIS-SWaT,291,transit switch,116.0,3,18,3,3,0,2,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,transit switch,116.0,3,18,3,3,0,2,1,policy-aware,1,re-route,1,2,0,0,0.014301828000043315
+GeNESIS-SWaT,291,transit switch,133.0,3,18,3,3,0,2,1,unrestricted,1,re-route,0,3,0,1,0.01447871100026532
+GeNESIS-SWaT,291,transit switch,133.0,3,18,3,3,0,2,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,291,transit switch,133.0,3,18,3,3,0,2,1,policy-aware,1,re-route,1,2,0,0,0.013899573999879067
+GeNESIS-SWaT,292,1 link,,3,18,3,6,2,0,1,unrestricted,1,re-route,0,3,0,1,0.014967729000090912
+GeNESIS-SWaT,292,1 link,,3,18,3,6,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,1 link,,3,18,3,6,2,0,1,policy-aware,1,re-route,1,2,0,0,0.01496952900015458
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01546127300025546
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,0,0,strict-only,1,re-route,0,3,0,0,0.014973211999858904
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014984783999807405
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015040618000057293
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.015083670999956666
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015014097999937803
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.016148500999861426
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015075694000188378
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.015424969999912719
+GeNESIS-SWaT,292,1 link,,3,18,3,6,2,0,1,unrestricted,1,re-route,0,3,0,1,0.014730986999893503
+GeNESIS-SWaT,292,1 link,,3,18,3,6,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,1 link,,3,18,3,6,2,0,1,policy-aware,1,re-route,1,2,0,0,0.01468267600012041
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.015103714999895601
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014579591000256187
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01600713599964365
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,1 link,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014586995000172465
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.01629848100037634
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014891916000124183
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014323961999707535
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014689258000089467
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014607478000016272
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.01475641800016092
+GeNESIS-SWaT,292,2 links,,3,18,3,6,2,0,1,unrestricted,1,re-route,0,3,0,1,0.014670453000235284
+GeNESIS-SWaT,292,2 links,,3,18,3,6,2,0,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,2 links,,3,18,3,6,2,0,1,policy-aware,1,re-route,1,2,0,0,0.014742647999810288
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,2,2,unrestricted,1,re-route,0,3,0,2,0.015224666999984038
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,2,2,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,2 links,,3,18,3,6,0,2,2,policy-aware,1,re-route,1,2,0,0,0.014486164000118151
+GeNESIS-SWaT,292,server node,0.0,3,18,3,6,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.3238747440000225
+GeNESIS-SWaT,292,server node,0.0,3,18,3,6,0,0,0,strict-only,1,re-decision,0,3,0,0,0.2991321429999516
+GeNESIS-SWaT,292,server node,0.0,3,18,3,6,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.30244937400038907
+GeNESIS-SWaT,292,server node,1.0,3,18,3,6,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.21224239999992278
+GeNESIS-SWaT,292,server node,1.0,3,18,3,6,0,0,0,strict-only,1,re-decision,0,3,0,0,0.2061252839998815
+GeNESIS-SWaT,292,server node,1.0,3,18,3,6,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.20483777700019346
+GeNESIS-SWaT,292,server node,101.0,3,18,3,6,0,0,0,unrestricted,1,re-decision,0,3,0,0,0.25330613100004484
+GeNESIS-SWaT,292,server node,101.0,3,18,3,6,0,0,0,strict-only,1,re-decision,0,3,0,0,0.24986170900001525
+GeNESIS-SWaT,292,server node,101.0,3,18,3,6,0,0,0,policy-aware,1,re-decision,0,3,0,0,0.25474044299971865
+GeNESIS-SWaT,292,transit switch,141.0,3,18,3,6,0,0,0,unrestricted,1,re-route,0,3,0,0,0.01825367900028141
+GeNESIS-SWaT,292,transit switch,141.0,3,18,3,6,0,0,0,strict-only,1,re-route,0,3,0,0,0.014811995000400202
+GeNESIS-SWaT,292,transit switch,141.0,3,18,3,6,0,0,0,policy-aware,1,re-route,0,3,0,0,0.014678021999770863
+GeNESIS-SWaT,292,transit switch,123.0,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014667768999970576
+GeNESIS-SWaT,292,transit switch,123.0,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,transit switch,123.0,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014591455000299902
+GeNESIS-SWaT,292,transit switch,132.0,3,18,3,6,0,1,1,unrestricted,1,re-route,0,3,0,1,0.014912150999862206
+GeNESIS-SWaT,292,transit switch,132.0,3,18,3,6,0,1,1,strict-only,1,nothing to route,3,0,0,0,0.0
+GeNESIS-SWaT,292,transit switch,132.0,3,18,3,6,0,1,1,policy-aware,1,re-route,1,2,0,0,0.014429712000037398

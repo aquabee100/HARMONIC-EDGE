@@ -22,7 +22,6 @@ The internal Python import namespace remains `harmonic_coop` for compatibility
 with the evaluated implementation. The public system and repository name is
 HARMONIC-EDGE.
 
-
 ## Quick start
 
 Python 3.10 or newer is required.
@@ -41,6 +40,14 @@ unit tests.
 ```bash
 ./scripts/generate_figures.sh
 ```
+
+## Revision experiments (R8)
+
+`core/experiments_r8/` contains the experiments added in revision phase: component ablation, end-to-end routing cost, smoothing-parameter
+sensitivity, non-grid industrial topologies (GENIND-style, ring-of-rings,
+mesh, GeNESIS), competitive solver baselines, certificate audit, failure
+recovery, congestion and robust planning. See `core/experiments_r8/README.md`;
+frozen outputs are in `core/reference_outputs/r8/`.
 
 ## ns-3
 

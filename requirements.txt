@@ -4,3 +4,5 @@ scipy>=1.10
 pytest>=7.0
 matplotlib>=3.7
 networkx>=3.0
+cvxpy>=1.9
+clarabel>=0.9
