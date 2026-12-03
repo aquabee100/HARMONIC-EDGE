@@ -24,6 +24,8 @@ py r8_search_solvers.py
 py r8_certificate_audit.py
 py r8_certificate_followup.py
 py r8_certificate_optimum_J.py
+py r8_fallback_check.py --set audit
+py r8_fallback_check.py --set campaign
 
 py r8_robustness.py --part A --grid-seeds 8110 8111 8112 8113 8114 8115 --genind-seeds 1 2 3 4 5 6 --genesis
 py r8_recovery_tiers.py

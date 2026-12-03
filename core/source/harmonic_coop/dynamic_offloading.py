@@ -35,6 +35,7 @@ from .multicommodity import (
     MultiCommodityCost,
     MultiCommoditySolution,
     commodity_from_source_sink,
+    equality_violation,
     particular_flows,
     shared_physical_load,
     solve_multicommodity_full_reference,
@@ -50,6 +51,7 @@ SearchPolicy = Literal["coordinate_pairwise", "exhaustive_screen", "certified_be
 TimelineMode = Literal["execution_only", "wall_clock"]
 
 
+from .routing_fallback import conic_routing_check
 from .certified_numerics import (
     verified_assignment_bound,
     verified_capacity_infeasible,
@@ -295,6 +297,11 @@ class _CertifiedSearchResult:
     pruned_by_capacity_lp: int
     max_open_nodes: int
     search_trace: tuple[float, ...]
+    unresolved_placements: int = 0
+
+
+class UnresolvedBatchError(InfeasibleBatchError):
+    pass
 
 
 @dataclass
@@ -354,6 +361,7 @@ class DynamicHarmonicOffloadingEngine:
     certified_use_calendar_bound: bool = True
     certified_tangent_response_count: int = 3
     certified_dual_maxiter: int = 5
+    certified_solver_fallback: bool = True
     certified_use_calendar_landscape: bool = True
     certified_calendar_landscape_limit: int = 50000
     certified_screen_warm_start_size: int = 3
@@ -373,6 +381,7 @@ class DynamicHarmonicOffloadingEngine:
     _max_split_depth: int = field(default=0, init=False, repr=False)
 
     def __post_init__(self) -> None:
+        self._fallback_log: list[str] = []
         if float(self.certified_boxed_dual_extra_safety) < 0.0:
             raise ValueError(
                 "certified_boxed_dual_extra_safety must be non-negative: a "
@@ -778,8 +787,10 @@ class DynamicHarmonicOffloadingEngine:
         warm_alpha: np.ndarray | None = None,
         solver_tol: float | None = None,
         mode_override: SolverMode | None = None,
+        routing_override: MultiCommoditySolution | None = None,
     ) -> _Evaluation:
         K = len(tasks)
+        self._eval_context = (tuple(tasks), float(decision_time))
         if not self._server_queue_feasible(tasks, placement, decision_time):
             dummy = MultiCommoditySolution(
                 X=np.zeros((K, self.plant.cx.n_edges)),
@@ -795,7 +806,10 @@ class DynamicHarmonicOffloadingEngine:
 
         commodities = self._commodities(tasks, placement)
         cost = self._routing_cost(decision_time, tasks, placement)
-        routing = self._solve_routing(commodities, cost, warm_alpha=warm_alpha, solver_tol=solver_tol, mode_override=mode_override)
+        if routing_override is not None:
+            routing = routing_override
+        else:
+            routing = self._solve_routing(commodities, cost, warm_alpha=warm_alpha, solver_tol=solver_tol, mode_override=mode_override)
         if not routing.success:
             z = np.full(K, np.inf)
             return _Evaluation(placement, np.inf, routing, z, z, z, z, z, z, 0.0, 0.0, False)
@@ -2358,17 +2372,64 @@ class DynamicHarmonicOffloadingEngine:
             mode_override="feasibility_projection",
         )
         if not projection.feasible:
-            return tag(cold, "cold_infeasible_no_projection")
+            return self._certified_resolve(placement, tag(cold, "cold_infeasible_no_projection"), tag)
         proj_solve = evaluate(
             placement, warm_alpha=projection.routing.alpha,
             solver_tol=self.final_solver_tol, mode_override=None)
         if not proj_solve.feasible:
-            return tag(proj_solve, "projection_solve_infeasible")
+            return self._certified_resolve(placement, tag(proj_solve, "projection_solve_infeasible"), tag)
         proj_warm = evaluate(
             placement, warm_alpha=proj_solve.routing.alpha,
             solver_tol=self.final_solver_tol, mode_override=None)
         chosen = better(proj_solve, proj_warm)
         return tag(chosen, "projection" if chosen is proj_solve else "projection_warm")
+
+    def _certified_resolve(self, placement, failed, tag):
+        if not self.certified_solver_fallback or failed.routing.status == "server_queue_infeasible":
+            return failed
+        ctx = getattr(self, "_eval_context", None)
+        if ctx is None:
+            return failed
+        tasks, decision_time = ctx
+        if not self._server_queue_feasible(tasks, placement, decision_time):
+            return failed
+        commodities = self._commodities(tasks, placement)
+        cost = self._routing_cost(decision_time, tasks, placement)
+        cap = self._batch_capacity()
+        bs = np.vstack([np.asarray(c.b, float) for c in commodities])
+        if self.plant.cx.n_faces:
+            cs = np.vstack([np.zeros(self.plant.cx.n_faces) if c.c is None else np.asarray(c.c, float)
+                            for c in commodities])
+        else:
+            cs = None
+        Xp = self._particular_operator.solve_many(bs, cs)
+        H = np.asarray(self._harmonic.H, float)
+        X, status, elapsed = conic_routing_check(cost, cap, Xp, H)
+        self._fallback_log.append(status)
+        if status == "infeasible":
+            return tag(failed, "fallback_certified_infeasible")
+        if status == "optimal":
+            alpha = (X - Xp) @ H
+            polished = self._evaluate(tasks, placement, decision_time, warm_alpha=alpha,
+                                      solver_tol=self.final_solver_tol)
+            if polished.feasible:
+                return tag(polished, "fallback_polished")
+            K = len(commodities)
+            load = cost.load(X)
+            sol = MultiCommoditySolution(
+                X=X, X_p=Xp, alpha=alpha, load=load, objective=float(cost.value(X)),
+                success=True, status="fallback_conic", method="harmonic_clarabel",
+                beta_1=self.beta_1, n_commodities=K, n_edges=self.plant.cx.n_edges,
+                capacity_violation=float(np.max(np.maximum(load - cap, 0.0))),
+                equality_violation=float(equality_violation(self.plant.cx, list(commodities), X)),
+                solve_time_s=elapsed, iterations=0)
+            ev = self._evaluate(tasks, placement, decision_time, routing_override=sol)
+            return tag(ev, "fallback_conic")
+        return tag(failed, "fallback_unresolved")
+
+    @staticmethod
+    def _is_unresolved(ev) -> bool:
+        return getattr(ev, "response_path", "") == "fallback_unresolved"
 
     def _certified_exact_evaluate(
         self,
@@ -2475,6 +2536,7 @@ class DynamicHarmonicOffloadingEngine:
             warm_candidates.append(fastest_place)
 
         warm_pruned_capacity_lp = 0
+        unresolved_lbs: list[float] = []
         for placement in warm_candidates:
             if not self._server_queue_feasible(tasks, placement, decision_time):
                 continue
@@ -2484,6 +2546,10 @@ class DynamicHarmonicOffloadingEngine:
             ev = self._certified_exact_evaluate(placement, evaluate)
             complete_evaluations += 1
             evaluated_placements.add(tuple(placement))
+            if self._is_unresolved(ev):
+                w_state = self._certified_admissible_servers(placement, cache)
+                if w_state is not None:
+                    unresolved_lbs.append(float(self._certified_node_bound(placement, cache, w_state[1])))
             if ev.feasible and (
                 incumbent is None
                 or ev.objective < upper - 1e-9
@@ -2551,6 +2617,8 @@ class DynamicHarmonicOffloadingEngine:
                 ev = self._certified_exact_evaluate(placement, evaluate)
                 complete_evaluations += 1
                 evaluated_placements.add(placement)
+                if self._is_unresolved(ev):
+                    unresolved_lbs.append(float(lb))
                 if ev.feasible and (
                     incumbent is None
                     or ev.objective < upper - 1e-9
@@ -2571,10 +2639,17 @@ class DynamicHarmonicOffloadingEngine:
                     raise InfeasibleBatchError(
                         "certified time budget expired before a feasible incumbent was found"
                     )
+                if unresolved_lbs:
+                    raise UnresolvedBatchError(
+                        "unresolved routing solves prevent an infeasibility certificate"
+                    )
                 raise InfeasibleBatchError(
                     "certified landscape proved the complete batch infeasible"
                 )
-            optimal = not timed_out and next_lower >= upper
+            open_unresolved = [u for u in unresolved_lbs if u < upper - 1e-9]
+            if open_unresolved:
+                next_lower = min(next_lower, min(open_unresolved))
+            optimal = not timed_out and not open_unresolved and next_lower >= upper
             lower = upper if optimal else float(min(next_lower, upper))
             gap = max(0.0, (upper - lower) / max(1.0, abs(upper)))
             return _CertifiedSearchResult(
@@ -2596,6 +2671,7 @@ class DynamicHarmonicOffloadingEngine:
                 ),
                 max_open_nodes=int(len(landscape)),
                 search_trace=tuple(trace),
+                unresolved_placements=len(unresolved_lbs),
             )
 
         open_heap: list[tuple[float, int, tuple[int, ...]]] = []
@@ -2644,6 +2720,8 @@ class DynamicHarmonicOffloadingEngine:
                 placement = tuple(int(x) for x in assignment)
                 ev = self._certified_exact_evaluate(placement, evaluate)
                 complete_evaluations += 1
+                if self._is_unresolved(ev):
+                    unresolved_lbs.append(float(lb))
                 if ev.feasible and (
                     incumbent is None
                     or ev.objective < upper - 1e-9
@@ -2696,13 +2774,22 @@ class DynamicHarmonicOffloadingEngine:
                 raise InfeasibleBatchError(
                     "certified time budget expired before a feasible incumbent was found"
                 )
+            if unresolved_lbs:
+                raise UnresolvedBatchError(
+                    "unresolved routing solves prevent an infeasibility certificate"
+                )
             raise InfeasibleBatchError("certified search proved the complete batch infeasible")
 
         if open_heap and open_heap[0][0] >= upper:
             open_heap.clear()
             timed_out = False
-        optimal = not open_heap and not timed_out
-        lower = upper if optimal else float(open_heap[0][0])
+        open_unresolved = [u for u in unresolved_lbs if u < upper - 1e-9]
+        optimal = not open_heap and not timed_out and not open_unresolved
+        if optimal:
+            lower = upper
+        else:
+            cands = [upper] + open_unresolved + ([float(open_heap[0][0])] if open_heap else [])
+            lower = float(min(cands))
         gap = max(0.0, (upper - lower) / max(1.0, abs(upper)))
         return _CertifiedSearchResult(
             placement=incumbent_place,
@@ -2721,6 +2808,7 @@ class DynamicHarmonicOffloadingEngine:
             pruned_by_capacity_lp=int(warm_pruned_capacity_lp),
             max_open_nodes=int(max_open),
             search_trace=tuple(trace),
+            unresolved_placements=len(unresolved_lbs),
         )
 
 

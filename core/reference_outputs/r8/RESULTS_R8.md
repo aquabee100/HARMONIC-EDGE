@@ -73,6 +73,13 @@ Certificate audit, 65 instances against exhaustive enumeration and Clarabel:
 | Routing feasibility disagreements | 0 |
 | Placement score difference at the optimum | at most 1.3e-4 |
 
+Solver fallback: when the routing solve fails on a complete placement, Certified
+search retries it with Clarabel. The placement is dropped only on an
+infeasibility certificate; otherwise it stays open and blocks an optimality
+claim. Old and new code give identical decisions on all 184 checked instances
+(68 audit, 24 ablation, 92 topology); the fallback was never triggered.
+Forced-failure tests are in `source/tests/test_certified_solver_failure.py`.
+
 ## R1.3 Smoothing parameter
 
 - Same placement in 120/120 decisions for eps from 1e-7 to 1e-3.
