@@ -1,6 +1,6 @@
 # Revision experiments (R8)
 
-Experiments added for the revision of IoT-74350-2026. They use the unchanged
+Experiments added for the revision. They use the unchanged
 engine in `core/source`.
 
 ## Requirements
