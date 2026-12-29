@@ -1,6 +1,6 @@
 # Revision experiments (R8)
 
-Experiments added during the revision phase They use the unchanged
+Experiments added during the revision phase. They use the unchanged
 engine in `core/source`.
 
 ## Requirements
@@ -19,12 +19,23 @@ ns-3: copy `ns3/ns3/harmonic-edge-replay.cc` and
 
 ```bash
 cd core/experiments_r8
-export LD_LIBRARY_PATH=/path/to/ns-3.47/build/lib
-bash run_all_r8.sh /path/to/ns-3.47/build/scratch/ns3.47-harmonic-edge-failure-replay-optimized
+export NS3_DIR=/path/to/ns-3.47
+export LD_LIBRARY_PATH=$NS3_DIR/build/lib
+bash run_all_r8.sh $NS3_DIR/build/scratch/ns3.47-harmonic-edge-failure-replay-optimized
 ```
 
-Outputs go to `core/generated_outputs/r8/`. The last step writes
-`R8_TABLES.md` from the CSV files. The outputs used in the paper are in
+To run the final and audit steps separately:
+
+```bash
+bash run_final_r8.sh
+bash run_audit3_r8.sh
+```
+
+These two scripts skip finished steps on a rerun. To repeat a step, delete its
+`.done` file in `core/generated_outputs/r8/`.
+
+Outputs go to `core/generated_outputs/r8/`. The last step of `run_all_r8.sh`
+writes `R8_TABLES.md` from the CSV files. The outputs used in the paper are in
 `core/reference_outputs/r8/`.
 
 All runs are single-threaded and sequential. Timings were measured on a 2-vCPU

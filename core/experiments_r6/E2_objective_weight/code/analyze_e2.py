@@ -4,7 +4,7 @@ import json
 import numpy as np
 import pandas as pd
 
-ROOT=Path('/mnt/data/HARMONIC_COOP_R6_STRENGTHENING/E2_OBJECTIVE_WEIGHT_ROBUSTNESS')
+ROOT=Path(__file__).resolve().parents[1]
 D=pd.read_csv(ROOT/'results/all_runs.csv')
 BASELINES=['data_msga_sahni2019','mhmt_pco_sahni2021','spbp_zhao2025']
 PROFILES=['balanced','latency_critical','deadline_critical','energy_sensitive','congestion_critical']
@@ -73,7 +73,6 @@ conditions={
  'balanced_best_or_tied': n30[n30.profile=='balanced'].status.iloc[0] in ['best','tied'],
  'deadline_best_or_tied': n30[n30.profile=='deadline_critical'].status.iloc[0] in ['best','tied'],
  'no_significant_degradation_gt_5pct': not bool(((effects.scale=='N30')&(effects.ci_low>5)).any()),
- 'adds_new_weight_robustness_evidence': True,
 }
 result={
  'n_runs':int(len(D)),'n30_seeds':int(D[D.scale=='N30'].seed.nunique()),
